@@ -1,0 +1,28 @@
+{
+  "finished": true,
+  "rows": {
+    "replays.csv": 4
+  },
+  "calls": 4,
+  "void_calls": 0,
+  "cost": 0.0,
+  "invalid_share": 0.0,
+  "strict_share": 1.0,
+  "replies_by_reason": {
+    "ok": 4
+  },
+  "cache_hit_share": 1.0,
+  "mean_prompt_tokens": 4458.0,
+  "mean_output_tokens": 12.0,
+  "reasoning_tokens": 0,
+  "providers": {
+    "openai": 4
+  },
+  "models": {
+    "gpt-6.1-terra": 4
+  },
+  "finish_reasons": {
+    "stop": 4
+  },
+  "transient_failures_retried": 0
+}

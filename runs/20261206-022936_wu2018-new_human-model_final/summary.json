@@ -1,0 +1,13 @@
+{
+  "finished": true,
+  "rows": {
+    "trials.csv": 4960
+  },
+  "units": 20,
+  "rounds": 160,
+  "rounds_ended_early": 0,
+  "choices": 4800,
+  "calls": 0,
+  "void_calls": 0,
+  "cost": 0
+}

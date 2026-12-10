@@ -1,0 +1,68 @@
+You have already finished grids 1 to 2. This is everything that was revealed on each of them, in the order of your clicks.
+
+Grid 1 (20 clicks):
+start (revealed for you): (10, 11) -> 55 points
+click 1: (9, 11) -> 63 points
+click 2: (9, 10) -> 68 points
+click 3: (8, 9) -> 67 points
+click 4: (8, 10) -> 70 points
+click 5: (7, 10) -> 67 points
+click 6: (7, 9) -> 64 points
+click 7: (8, 11) -> 68 points
+click 8: (7, 11) -> 64 points
+click 9: (9, 9) -> 64 points
+click 10: (6, 10) -> 58 points
+click 11: (8, 8) -> 58 points
+click 12: (10, 9) -> 56 points
+click 13: (10, 10) -> 58 points
+click 14: (7, 8) -> 55 points
+click 15: (9, 8) -> 56 points
+click 16: (6, 9) -> 55 points
+click 17: (6, 11) -> 54 points
+click 18: (8, 10) -> 71 points
+click 19: (8, 10) -> 70 points
+click 20: (8, 10) -> 72 points
+
+Grid 2 (40 clicks):
+start (revealed for you): (7, 3) -> 55 points
+click 1: (7, 4) -> 64 points
+click 2: (7, 5) -> 69 points
+click 3: (7, 6) -> 64 points
+click 4: (7, 7) -> 57 points
+click 5: (6, 5) -> 64 points
+click 6: (5, 5) -> 57 points
+click 7: (8, 5) -> 65 points
+click 8: (6, 6) -> 61 points
+click 9: (8, 6) -> 61 points
+click 10: (8, 4) -> 62 points
+click 11: (9, 5) -> 55 points
+click 12: (6, 4) -> 60 points
+click 13: (9, 4) -> 54 points
+click 14: (5, 4) -> 52 points
+click 15: (8, 7) -> 53 points
+click 16: (8, 3) -> 52 points
+click 17: (6, 7) -> 52 points
+click 18: (6, 3) -> 52 points
+click 19: (5, 6) -> 51 points
+click 20: (9, 6) -> 52 points
+click 21: (7, 8) -> 42 points
+click 22: (7, 2) -> 42 points
+click 23: (5, 3) -> 45 points
+click 24: (9, 3) -> 46 points
+click 25: (10, 5) -> 42 points
+click 26: (4, 5) -> 43 points
+click 27: (5, 7) -> 44 points
+click 28: (7, 5) -> 69 points
+click 29: (9, 7) -> 44 points
+click 30: (7, 5) -> 68 points
+click 31: (7, 5) -> 67 points
+click 32: (7, 5) -> 67 points
+click 33: (7, 5) -> 68 points
+click 34: (7, 5) -> 68 points
+click 35: (7, 5) -> 68 points
+click 36: (7, 5) -> 69 points
+click 37: (7, 5) -> 68 points
+click 38: (7, 5) -> 67 points
+click 39: (7, 4) -> 65 points
+click 40: (7, 5) -> 69 points
+

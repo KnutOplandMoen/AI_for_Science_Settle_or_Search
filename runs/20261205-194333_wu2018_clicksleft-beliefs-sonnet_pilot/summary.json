@@ -1,0 +1,25 @@
+{
+  "finished": true,
+  "rows": {
+    "probes.csv": 24,
+    "probe_states.csv": 20
+  },
+  "calls": 2,
+  "void_calls": 0,
+  "cost": 0.0,
+  "notional_cost": 0.017396,
+  "cache_hit_share": 0.0,
+  "mean_prompt_tokens": 1723.0,
+  "mean_output_tokens": 181.0,
+  "reasoning_tokens": 0,
+  "providers": {
+    "anthropic": 2
+  },
+  "models": {
+    "claude-sonnet-5-5": 2
+  },
+  "finish_reasons": {
+    "stop": 2
+  },
+  "transient_failures_retried": 0
+}

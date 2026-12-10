@@ -1,0 +1,5 @@
+state,env_class,goal,structure,source,n_revealed,condition,clicks_left,ask,tile,valid,reason,is_new,shape,last_tile,target,distance_to_last,distance_to_target
+rough_accumulation_s000,rough,accumulation,structured,human,20,short,1,1,55,True,ok,True,11x11,44,,1,
+rough_accumulation_s000,rough,accumulation,structured,human,20,short,1,2,55,True,ok,True,11x11,44,,1,
+rough_accumulation_s000,rough,accumulation,structured,human,20,short,1,3,55,True,ok,True,11x11,44,,1,
+rough_accumulation_s000,rough,accumulation,structured,human,20,short,1,4,55,True,ok,True,11x11,44,,1,

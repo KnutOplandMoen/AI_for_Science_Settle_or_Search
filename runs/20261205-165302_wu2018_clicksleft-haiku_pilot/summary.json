@@ -1,0 +1,29 @@
+{
+  "finished": true,
+  "rows": {
+    "replays.csv": 4
+  },
+  "calls": 4,
+  "void_calls": 0,
+  "cost": 0.0,
+  "notional_cost": 0.001168,
+  "invalid_share": 0.0,
+  "strict_share": 1.0,
+  "replies_by_reason": {
+    "ok": 4
+  },
+  "cache_hit_share": 0.75,
+  "mean_prompt_tokens": 1592.0,
+  "mean_output_tokens": 400.8,
+  "reasoning_tokens": 1547,
+  "providers": {
+    "anthropic": 4
+  },
+  "models": {
+    "claude-haiku-5-5": 4
+  },
+  "finish_reasons": {
+    "stop": 4
+  },
+  "transient_failures_retried": 0
+}

@@ -1,0 +1,28 @@
+{
+  "finished": true,
+  "rows": {
+    "replays.csv": 1196
+  },
+  "calls": 1196,
+  "void_calls": 0,
+  "cost": 0.0,
+  "invalid_share": 0.0,
+  "strict_share": 1.0,
+  "replies_by_reason": {
+    "ok": 1196
+  },
+  "cache_hit_share": 0.9891,
+  "mean_prompt_tokens": 4457.4,
+  "mean_output_tokens": 12.0,
+  "reasoning_tokens": 0,
+  "providers": {
+    "openai": 1196
+  },
+  "models": {
+    "gpt-6-luna": 1196
+  },
+  "finish_reasons": {
+    "stop": 1196
+  },
+  "transient_failures_retried": 0
+}

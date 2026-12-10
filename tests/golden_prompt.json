@@ -1,0 +1,45 @@
+{
+ "standard": {
+  "prompt_hash": "3709d7c95403a747aa7704177dd7bd5d144bf4d14505852a460c093c2fd494d3",
+  "rendered": {
+   "wu2018/accumulation/prefix": "d2da6a3e2b5eb4da169d5d6d23e8665c163c9633d43a468b90c37903821f773b",
+   "wu2018/accumulation/answer-only": "2967a23c08f7671253a2463d27b5d1c918f5cbc4c35b396f4f5d5694f84113d9",
+   "wu2018/accumulation/think-aloud": "3e5d914e77a726f1f724dd4f477d1ef5c5f1cead5be7188409caac1202b61cc9",
+   "wu2018/accumulation/probe": "edf8e50250b269cdc6781a5d344a64b1fd3d4fed9959f187192e83056c30de8d",
+   "wu2018/maximization/prefix": "118815425e6f0fd99764ae2dc997f6a2d6408f8585ec0527533930cffd27ea2e",
+   "wu2018/maximization/answer-only": "cf2fb2150c08a721928a1dbdc753e7bff21b3530c43660761ad18fa5c4fa7dd0",
+   "wu2018/maximization/think-aloud": "7c628b782e4b53ea558c238283140fadf69a677fa36f935d380ec80ef0ae0eda",
+   "wu2018/maximization/probe": "7a388d0038aec941bc45fe6462c56d9108baf96c3fa194a90fd45651519ae2a0",
+   "grid-6x6x6/accumulation/prefix": "40800e077f293ce52f006d9d948f0dddc2456b2b9037e582d1e38fb1b63a49cb",
+   "grid-6x6x6/accumulation/answer-only": "cc66a73f5a3abe6c74960e0061b04a1e5e23fb1cda6529634a0cddb71b355cfb",
+   "grid-6x6x6/accumulation/think-aloud": "dc4f696ee0648ec1a05e104d64e4d31fe767ebfb49db84caa1f526e9f90860f9",
+   "grid-6x6x6/accumulation/probe": "24797589f3a1b1d2198947bbfb915fc58842fbf65b09b495db0e9ad1fc8fefe4",
+   "grid-6x6x6/maximization/prefix": "30fc9568ce5a9093096cdb239c30912df5e90ff7dd81733fb53e12ca255146cf",
+   "grid-6x6x6/maximization/answer-only": "a535e283d406cbeb97696b37b0c0963b151d6f400a178565ae1ae7bbf722dba9",
+   "grid-6x6x6/maximization/think-aloud": "b785963cdbc6f22ec782e99f7b07a5399c944bb2f2398f68543582d2c027db3f",
+   "grid-6x6x6/maximization/probe": "b3f806e8d373563665614b660172fd557816530da03facc709c4923e35da4701",
+   "grid-5x5x5x5/accumulation/prefix": "99562ebc84f19bd75c391cf9a004469700bbf39afe3fb87a0fc67ebba84783ae",
+   "grid-5x5x5x5/accumulation/answer-only": "7d867a9905aeae94727ef89ee3835784084f8458756445a27398ca237a9dcfc8",
+   "grid-5x5x5x5/accumulation/think-aloud": "7c9e3e084e51c0cae7ad4c53700a47639971f05bf65b6650cf7dad9098981a04",
+   "grid-5x5x5x5/accumulation/probe": "b3b3093543b70535757d2062f5ed1cd210164954a0eec9ef140345c5a1c5d559",
+   "grid-5x5x5x5/maximization/prefix": "d7b58c79c6367519da6b86dd494b5e8513aa4566402a4b984d057bdaa289599b",
+   "grid-5x5x5x5/maximization/answer-only": "eff49ed33d7c32b1a7ec7707f2bf52477f3dc541e3b6087e7ec53d4d786a108f",
+   "grid-5x5x5x5/maximization/think-aloud": "9c7585f24d06039c5cdec315f31016d84278a997e61c1be626da3958f6301b92",
+   "grid-5x5x5x5/maximization/probe": "fca2e126b820c1641e91813d3b3ac679505bf153bb89b9a91cf9f8b4f00fc8c6",
+   "grid-30x30/accumulation/prefix": "2b051aa7a380cc22e7b2a792b235a315574c9fb088dec742f862f4959ac0df48",
+   "grid-30x30/accumulation/answer-only": "b6c2e8393ddaca9e93fd1ee2604e1513f1acc872c7fa53a39e15c7400c97a6fc",
+   "grid-30x30/accumulation/think-aloud": "c86d1e656737472bbcb23937d3e0deea69fbe25be5b77f146dff65badf4355a1",
+   "grid-30x30/accumulation/probe": "913472cdaa9aad85e279abd0c5db5c302607b61530027bb3683aa8ba07555993",
+   "grid-30x30/maximization/prefix": "2571063071fcddc9c5443ce97df62c41c17b1f846604854e7500e95b2b88e883",
+   "grid-30x30/maximization/answer-only": "b5697cf42d59b2a262f9e2398064acc8268f758f465d1695b1fa222fc9f9130b",
+   "grid-30x30/maximization/think-aloud": "4b069963b53050a1a4e3f648ef31fa4b586934cdc4746dfece420e9538fba311",
+   "grid-30x30/maximization/probe": "d2c29cebe9e192d4d6d84475396a89e5419b4a019d138ab97aad2b398e2022b8"
+  }
+ },
+ "request_bodies": {
+  "haiku-5.5": "c07e4f8e0bd8de803078fba99b74ac701edade2048f9fee32a6f8514643a6be5",
+  "luna": "e11f778cc5d2c3a55c7196ef6ae623e879762862b8717db5a494fb8d883f9f3a",
+  "terra": "8a5031c9212390757294799e11d384bff7f5e5dca224fec62d11ee511a2f7a1d",
+  "haiku-5.5-medium": "a86f85feeb1d96467252563ec348781281adffc11104a4a4b977bfff626df966"
+ }
+}

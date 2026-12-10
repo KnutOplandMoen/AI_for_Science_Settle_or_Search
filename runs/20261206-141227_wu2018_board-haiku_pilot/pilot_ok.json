@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "arm": "board-haiku",
+  "run_id": "20261206-141227_wu2018_board-haiku_pilot",
+  "unit": "rough_accumulation_p001",
+  "counts_as_data": true,
+  "settings_hash": "59ef77b802666355c43bfe1551ded660e05e2b7af57450ae4889e039eb151f93",
+  "plan_hash": "38e232f431f0a3e85292110da633086b9f6cf0ffb83214e28d64d9cf8a5e5d7c",
+  "time": "2026-12-06T14:29:35+00:00",
+  "estimate": {
+    "calls": 4800,
+    "calls_per_unit": 240,
+    "prefix_tokens": 631,
+    "state_tokens": 680.7,
+    "output_tokens": 4012,
+    "cost_per_call": 0.0,
+    "cost_per_unit": 0.0,
+    "cost": 0.0
+  },
+  "projection": {
+    "calls": 240,
+    "cost": 0.0,
+    "cost_per_call": 0.0,
+    "remaining_calls": 4560,
+    "arm_spent": 0.0,
+    "arm_projected": 0.0,
+    "arm_budget": 0.01
+  },
+  "checks": {
+    "served": {
+      "ok": true,
+      "detail": "240 of 240 calls by anthropic as claude-haiku-5-5"
+    },
+    "reasoning": {
+      "ok": true,
+      "detail": "225 of 240 calls with reasoning tokens; reasoning is low"
+    },
+    "states": {
+      "ok": true,
+      "detail": "240 distinct states in 240 decisions"
+    },
+    "cost": {
+      "ok": true,
+      "detail": "$0.000000 per call; estimated $0.000000"
+    },
+    "budget": {
+      "ok": true,
+      "detail": "projected $0.00 of $0.01"
+    }
+  }
+}

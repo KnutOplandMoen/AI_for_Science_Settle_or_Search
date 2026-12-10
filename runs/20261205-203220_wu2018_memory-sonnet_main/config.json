@@ -1,0 +1,209 @@
+{
+  "run_id": "20261205-203220_wu2018_memory-sonnet_main",
+  "kind": "play",
+  "started": "2026-12-05T20:32:20+00:00",
+  "arm": {
+    "name": "memory-sonnet",
+    "kind": "play",
+    "model": "sonnet-5.5-sub-low",
+    "task": "wu2018",
+    "prompt": "standard",
+    "reply": "answer-only",
+    "think_words": 100,
+    "structure": "structured",
+    "cells": [
+      [
+        "rough",
+        "accumulation"
+      ],
+      [
+        "smooth",
+        "accumulation"
+      ]
+    ],
+    "first_participant": 1,
+    "participants": 20,
+    "budget": 0.01,
+    "pilot_counts": true,
+    "workers": 4,
+    "rounds": "human",
+    "memory": "own",
+    "states": "",
+    "n_states": 0,
+    "asks": 0,
+    "tiles_per_bin": 0,
+    "mode": "",
+    "repeat": 0,
+    "cut": 0
+  },
+  "configuration": {
+    "name": "sonnet-5.5-sub-low",
+    "slug": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "reasoning": "low",
+    "reasoning_off": "effort-none",
+    "max_tokens": 8000,
+    "cache": "none",
+    "cache_key": false,
+    "sampling": {},
+    "sampling_status": {
+      "temperature": "not-settable"
+    },
+    "backend": "claude-cli"
+  },
+  "catalogue": {
+    "slug": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "backend": "claude-cli",
+    "program": "claude",
+    "program_version": "2.1.322 (Claude Code)",
+    "arguments": [
+      "-p",
+      "--system-prompt",
+      "",
+      "--tools",
+      "",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence",
+      "--strict-mcp-config",
+      "--disable-slash-commands",
+      "--setting-sources",
+      "",
+      "--model",
+      "claude-sonnet-5-5",
+      "--effort",
+      "low"
+    ],
+    "environment": {
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8000"
+    },
+    "hidden_variables": [
+      "CLAUDE",
+      "ANTHROPIC",
+      "CODEX",
+      "OPENAI",
+      "VSCODE",
+      "ELECTRON",
+      "MCP_"
+    ],
+    "supported_parameters": [
+      "reasoning",
+      "max_tokens"
+    ],
+    "pricing": {
+      "prompt": 0.0,
+      "completion": 0.0
+    },
+    "billing": "subscription: calls are not billed; the cost of a call is logged as 0"
+  },
+  "agent": "llm:sonnet-5.5-sub-low",
+  "task": {
+    "name": "wu2018",
+    "shape": [
+      11,
+      11
+    ],
+    "classes": {
+      "rough": 1.0,
+      "smooth": 2.0
+    },
+    "rounds": 8,
+    "horizons": [
+      20,
+      40
+    ],
+    "reward_max": 100,
+    "scale_range": [
+      60,
+      80
+    ],
+    "pool_size": 20,
+    "n_examples": 4,
+    "goals": [
+      "accumulation",
+      "maximization"
+    ]
+  },
+  "structure": "structured",
+  "units": [
+    [
+      "rough",
+      "accumulation",
+      2
+    ],
+    [
+      "smooth",
+      "accumulation",
+      3
+    ],
+    [
+      "smooth",
+      "accumulation",
+      4
+    ],
+    [
+      "rough",
+      "accumulation",
+      9
+    ],
+    [
+      "rough",
+      "accumulation",
+      10
+    ],
+    [
+      "smooth",
+      "accumulation",
+      11
+    ],
+    [
+      "smooth",
+      "accumulation",
+      12
+    ],
+    [
+      "rough",
+      "accumulation",
+      17
+    ],
+    [
+      "rough",
+      "accumulation",
+      18
+    ],
+    [
+      "smooth",
+      "accumulation",
+      19
+    ],
+    [
+      "smooth",
+      "accumulation",
+      20
+    ]
+  ],
+  "prompt": {
+    "version": "standard",
+    "sha256": "3709d7c95403a747aa7704177dd7bd5d144bf4d14505852a460c093c2fd494d3",
+    "reply": "answer-only",
+    "think_words": 100
+  },
+  "max_attempts": 3,
+  "budget_cap": 0.01,
+  "pilot": {
+    "run_id": "20261205-202001_wu2018_memory-sonnet_pilot",
+    "unit": "rough_accumulation_p001",
+    "counts_as_data": true
+  },
+  "settings_hash": "1974d76cc9b902189b2d7d14c2fc295052104eef8b117386ad0ea74789384054",
+  "plan_hash": "1b4ba72fa6062071f26b33755bfab243e8191b02afa5dd3606a3befea8f72187",
+  "git_commit": "82ee38b7",
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.4.2",
+    "pandas": "3.0.2",
+    "httpx": "0.28.1"
+  }
+}

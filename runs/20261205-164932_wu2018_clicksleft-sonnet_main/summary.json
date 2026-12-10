@@ -1,0 +1,29 @@
+{
+  "finished": true,
+  "rows": {
+    "replays.csv": 1196
+  },
+  "calls": 1196,
+  "void_calls": 0,
+  "cost": 0.0,
+  "notional_cost": 2.877124,
+  "invalid_share": 0.0,
+  "strict_share": 0.9666,
+  "replies_by_reason": {
+    "ok": 1196
+  },
+  "cache_hit_share": 0.7475,
+  "mean_prompt_tokens": 1568.4,
+  "mean_output_tokens": 70.2,
+  "reasoning_tokens": 65496,
+  "providers": {
+    "anthropic": 1196
+  },
+  "models": {
+    "claude-sonnet-5-5": 1196
+  },
+  "finish_reasons": {
+    "stop": 1196
+  },
+  "transient_failures_retried": 0
+}

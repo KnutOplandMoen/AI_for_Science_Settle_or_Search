@@ -1,0 +1,25 @@
+{
+  "finished": true,
+  "rows": {
+    "probes.csv": 6756,
+    "probe_states.csv": 5980
+  },
+  "calls": 598,
+  "void_calls": 0,
+  "cost": 0.0,
+  "notional_cost": 0.430858,
+  "cache_hit_share": 0.0,
+  "mean_prompt_tokens": 1738.5,
+  "mean_output_tokens": 746.0,
+  "reasoning_tokens": 344163,
+  "providers": {
+    "anthropic": 598
+  },
+  "models": {
+    "claude-haiku-5-5": 598
+  },
+  "finish_reasons": {
+    "stop": 598
+  },
+  "transient_failures_retried": 0
+}

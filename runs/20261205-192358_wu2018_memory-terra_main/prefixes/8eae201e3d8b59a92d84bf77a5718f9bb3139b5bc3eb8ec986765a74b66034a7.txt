@@ -1,0 +1,25 @@
+You have already finished grid 1. This is everything that was revealed on it, in the order of your clicks.
+
+Grid 1 (20 clicks):
+start (revealed for you): (11, 7) -> 60 points
+click 1: (10, 7) -> 42 points
+click 2: (11, 6) -> 40 points
+click 3: (11, 8) -> 30 points
+click 4: (11, 7) -> 60 points
+click 5: (10, 8) -> 26 points
+click 6: (9, 7) -> 39 points
+click 7: (11, 7) -> 60 points
+click 8: (11, 7) -> 60 points
+click 9: (11, 7) -> 61 points
+click 10: (11, 7) -> 60 points
+click 11: (10, 6) -> 31 points
+click 12: (11, 7) -> 61 points
+click 13: (11, 7) -> 61 points
+click 14: (11, 7) -> 59 points
+click 15: (11, 7) -> 60 points
+click 16: (11, 7) -> 59 points
+click 17: (11, 7) -> 61 points
+click 18: (11, 7) -> 59 points
+click 19: (11, 7) -> 61 points
+click 20: (11, 7) -> 61 points
+

@@ -1,0 +1,24 @@
+{
+  "finished": true,
+  "rows": {
+    "probes.csv": 6756,
+    "probe_states.csv": 5980
+  },
+  "calls": 598,
+  "void_calls": 0,
+  "cost": 0.0,
+  "cache_hit_share": 0.9967,
+  "mean_prompt_tokens": 4580.2,
+  "mean_output_tokens": 172.4,
+  "reasoning_tokens": 0,
+  "providers": {
+    "openai": 598
+  },
+  "models": {
+    "gpt-6-luna": 598
+  },
+  "finish_reasons": {
+    "stop": 598
+  },
+  "transient_failures_retried": 0
+}

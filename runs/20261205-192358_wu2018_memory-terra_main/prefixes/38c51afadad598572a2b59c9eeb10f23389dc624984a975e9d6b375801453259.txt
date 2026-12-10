@@ -1,0 +1,19 @@
+Instructions:
+
+Please read the following instructions very carefully:
+
+In the following study, you will be presented with a series of 8 different grids to explore. By clicking on tiles in the grid, you reveal points that are associated to the location on the grid. On each grid, you will have either 20 or 40 clicks, with the number of remaining clicks displayed below the tiles revealed so far. When you run out of clicks, you will start a new trial on the next unexplored grid.
+
+Each grid has 121 tiles, arranged as 11 x 11. A tile is named by its coordinates (row, column), one whole number for each position:
+row: from 1 to 11
+column: from 1 to 11
+Two tiles are next to each other when their coordinates differ by 1 in one position and are equal in every other position. The smaller the differences between the coordinates of two tiles, the closer the tiles are to each other.
+
+Each grid starts with a single tile revealed. You click a tile by writing its coordinates, and the tile will display a number corresponding to the number of points you gain. Previously revealed tiles can also be reselected and there may be small changes in the point value.
+
+It is your task to gain as many points as possible across all 8 grids. You will be assigned a bonus based on your total score across all grids.
+
+Important! Points are clustered along the grid, such that areas with high-value points tend to appear close to each other and areas of low-value points tend to appear close to each other.
+
+All payoffs are greater than zero, with the maximum payoff differing between grids.
+

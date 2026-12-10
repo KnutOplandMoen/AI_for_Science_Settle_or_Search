@@ -1,0 +1,961 @@
+model,metric,boards,mean,low,high,group,deadline
+All four,signed_gap,150,-2.5212262,-3.0713616,-1.9718645,All tiles,both
+All four,absolute_gap,150,4.6029955,4.2485238,4.9668506,All tiles,both
+All four,bayes_mass,150,0.76472144,0.75082025,0.7791122,All tiles,both
+All four,absolute_mass_gap,150,0.11755652,0.11063223,0.12462494,All tiles,both
+All four,llm_mse,150,232.57804,212.65887,253.88595,All tiles,both
+All four,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,both
+All four,llm_coverage,150,0.74724753,0.73148443,0.76223333,All tiles,both
+All four,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,both
+All four,llm_width,150,28.9537,27.801502,30.065817,All tiles,both
+All four,bayes_width,150,30.040576,28.072529,31.978036,All tiles,both
+All four,excess_mse,150,31.617975,16.032835,45.873391,All tiles,both
+All four,coverage_gap,150,-0.037639479,-0.059334874,-0.01437883,All tiles,both
+All four,llm_truth_gap,150,-1.1382779,-2.2540542,-0.041146904,All tiles,both
+All four,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,both
+All four,llm_truth_abs_gap,150,10.95733,10.438907,11.469789,All tiles,both
+All four,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,both
+haiku,signed_gap,150,-2.4175157,-3.0020764,-1.8673635,All tiles,both
+haiku,absolute_gap,150,4.7826345,4.3894032,5.1952442,All tiles,both
+haiku,bayes_mass,150,0.76304523,0.74530874,0.78058229,All tiles,both
+haiku,absolute_mass_gap,150,0.12958582,0.11983159,0.1405364,All tiles,both
+haiku,llm_mse,150,248.81766,223.48015,276.10963,All tiles,both
+haiku,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,both
+haiku,llm_coverage,150,0.71990267,0.69774294,0.74138826,All tiles,both
+haiku,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,both
+haiku,llm_width,150,28.675419,27.605097,29.753228,All tiles,both
+haiku,bayes_width,150,30.040576,28.072529,31.978036,All tiles,both
+haiku,excess_mse,150,47.857593,28.746586,67.867416,All tiles,both
+haiku,coverage_gap,150,-0.064984334,-0.092901614,-0.037039887,All tiles,both
+haiku,llm_truth_gap,150,-1.0345674,-2.2541907,0.1222863,All tiles,both
+haiku,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,both
+haiku,llm_truth_abs_gap,150,11.343671,10.72057,11.991771,All tiles,both
+haiku,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,both
+luna,signed_gap,150,-2.6047489,-3.4406779,-1.7519779,All tiles,both
+luna,absolute_gap,150,5.3981379,4.8962399,5.9080928,All tiles,both
+luna,bayes_mass,150,0.73187082,0.71636534,0.74798724,All tiles,both
+luna,absolute_mass_gap,150,0.14225094,0.13277744,0.15190933,All tiles,both
+luna,llm_mse,150,243.47468,222.99093,265.37097,All tiles,both
+luna,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,both
+luna,llm_coverage,150,0.72447943,0.70765866,0.74073638,All tiles,both
+luna,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,both
+luna,llm_width,150,28.020659,26.876439,29.146751,All tiles,both
+luna,bayes_width,150,30.040576,28.072529,31.978036,All tiles,both
+luna,excess_mse,150,42.514615,24.666996,59.627375,All tiles,both
+luna,coverage_gap,150,-0.06040757,-0.083387515,-0.034922123,All tiles,both
+luna,llm_truth_gap,150,-1.2218006,-2.4807405,0.034198071,All tiles,both
+luna,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,both
+luna,llm_truth_abs_gap,150,11.281111,10.766512,11.788975,All tiles,both
+luna,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,both
+sonnet,signed_gap,150,-1.9402733,-2.5279267,-1.3473988,All tiles,both
+sonnet,absolute_gap,150,4.2355875,3.8943788,4.5950232,All tiles,both
+sonnet,bayes_mass,150,0.79568686,0.77911992,0.81245537,All tiles,both
+sonnet,absolute_mass_gap,150,0.10455483,0.096728875,0.11247413,All tiles,both
+sonnet,llm_mse,150,232.95538,212.89711,254.56441,All tiles,both
+sonnet,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,both
+sonnet,llm_coverage,150,0.76550004,0.7482082,0.78209836,All tiles,both
+sonnet,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,both
+sonnet,llm_width,150,30.364993,29.214086,31.46289,All tiles,both
+sonnet,bayes_width,150,30.040576,28.072529,31.978036,All tiles,both
+sonnet,excess_mse,150,31.995311,17.240785,44.66138,All tiles,both
+sonnet,coverage_gap,150,-0.019386968,-0.041820266,0.0048673113,All tiles,both
+sonnet,llm_truth_gap,150,-0.55732501,-1.7437577,0.61901759,All tiles,both
+sonnet,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,both
+sonnet,llm_truth_abs_gap,150,11.022691,10.503242,11.553248,All tiles,both
+sonnet,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,both
+terra,signed_gap,150,-3.1223667,-3.6720152,-2.6177649,All tiles,both
+terra,absolute_gap,150,3.9956221,3.5808411,4.4550395,All tiles,both
+terra,bayes_mass,150,0.76828282,0.75573877,0.7814376,All tiles,both
+terra,absolute_mass_gap,150,0.093834489,0.087116882,0.10072666,All tiles,both
+terra,llm_mse,150,205.06445,187.41497,223.7172,All tiles,both
+terra,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,both
+terra,llm_coverage,150,0.77910796,0.75960878,0.79734779,All tiles,both
+terra,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,both
+terra,llm_width,150,28.753729,27.242446,30.244833,All tiles,both
+terra,bayes_width,150,30.040576,28.072529,31.978036,All tiles,both
+terra,excess_mse,150,4.1043806,-11.458757,17.347077,All tiles,both
+terra,coverage_gap,150,-0.0057790434,-0.028336016,0.018551032,All tiles,both
+terra,llm_truth_gap,150,-1.7394184,-2.7138769,-0.76668161,All tiles,both
+terra,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,both
+terra,llm_truth_abs_gap,150,10.181849,9.6792668,10.668981,All tiles,both
+terra,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,both
+All four,signed_gap,150,-2.5322952,-3.0818977,-1.9786335,All tiles,1
+All four,absolute_gap,150,4.6424048,4.2897363,5.0054529,All tiles,1
+All four,bayes_mass,150,0.76392076,0.74963718,0.7786452,All tiles,1
+All four,absolute_mass_gap,150,0.11774947,0.11060724,0.12515364,All tiles,1
+All four,llm_mse,150,233.90541,213.76367,255.16624,All tiles,1
+All four,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,1
+All four,llm_coverage,150,0.74580598,0.73015344,0.76073546,All tiles,1
+All four,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,1
+All four,llm_width,150,28.939289,27.778666,30.059426,All tiles,1
+All four,bayes_width,150,30.040576,28.072529,31.978036,All tiles,1
+All four,excess_mse,150,32.945348,17.648989,46.713809,All tiles,1
+All four,coverage_gap,150,-0.039081022,-0.060443032,-0.015778187,All tiles,1
+All four,llm_truth_gap,150,-1.1493469,-2.2484234,-0.054815208,All tiles,1
+All four,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,1
+All four,llm_truth_abs_gap,150,10.997117,10.476177,11.51706,All tiles,1
+All four,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,1
+haiku,signed_gap,150,-2.5895081,-3.1619018,-2.0256582,All tiles,1
+haiku,absolute_gap,150,4.8934456,4.4936271,5.3045581,All tiles,1
+haiku,bayes_mass,150,0.75850474,0.74051276,0.77629715,All tiles,1
+haiku,absolute_mass_gap,150,0.13264352,0.12255672,0.14400244,All tiles,1
+haiku,llm_mse,150,250.60494,225.76207,277.19616,All tiles,1
+haiku,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,1
+haiku,llm_coverage,150,0.71637087,0.69400339,0.73874512,All tiles,1
+haiku,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,1
+haiku,llm_width,150,28.460644,27.417551,29.507418,All tiles,1
+haiku,bayes_width,150,30.040576,28.072529,31.978036,All tiles,1
+haiku,excess_mse,150,49.644873,31.06623,68.59261,All tiles,1
+haiku,coverage_gap,150,-0.068516133,-0.096455604,-0.03967753,All tiles,1
+haiku,llm_truth_gap,150,-1.2065599,-2.3787068,-0.082379136,All tiles,1
+haiku,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,1
+haiku,llm_truth_abs_gap,150,11.384267,10.756358,12.030094,All tiles,1
+haiku,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,1
+luna,signed_gap,150,-2.4597001,-3.2999695,-1.6019511,All tiles,1
+luna,absolute_gap,150,5.3600758,4.8489262,5.9026611,All tiles,1
+luna,bayes_mass,150,0.73670012,0.71892658,0.75469807,All tiles,1
+luna,absolute_mass_gap,150,0.13973629,0.12916651,0.15082945,All tiles,1
+luna,llm_mse,150,245.12028,224.18889,267.67655,All tiles,1
+luna,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,1
+luna,llm_coverage,150,0.72774937,0.70913503,0.74554852,All tiles,1
+luna,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,1
+luna,llm_width,150,28.401898,27.086489,29.686456,All tiles,1
+luna,bayes_width,150,30.040576,28.072529,31.978036,All tiles,1
+luna,excess_mse,150,44.160215,26.879054,60.791785,All tiles,1
+luna,coverage_gap,150,-0.057137636,-0.081454835,-0.03030236,All tiles,1
+luna,llm_truth_gap,150,-1.0767518,-2.3510266,0.16738735,All tiles,1
+luna,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,1
+luna,llm_truth_abs_gap,150,11.331656,10.82263,11.842426,All tiles,1
+luna,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,1
+sonnet,signed_gap,150,-1.9172017,-2.5261411,-1.3120302,All tiles,1
+sonnet,absolute_gap,150,4.2585653,3.9048845,4.6281788,All tiles,1
+sonnet,bayes_mass,150,0.7930694,0.7767056,0.80982067,All tiles,1
+sonnet,absolute_mass_gap,150,0.1061023,0.097733061,0.1145728,All tiles,1
+sonnet,llm_mse,150,234.37884,214.08656,256.17052,All tiles,1
+sonnet,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,1
+sonnet,llm_coverage,150,0.76072899,0.74322796,0.77811925,All tiles,1
+sonnet,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,1
+sonnet,llm_width,150,30.186055,29.004372,31.32364,All tiles,1
+sonnet,bayes_width,150,30.040576,28.072529,31.978036,All tiles,1
+sonnet,excess_mse,150,33.418777,18.79283,45.860573,All tiles,1
+sonnet,coverage_gap,150,-0.024158018,-0.047014669,0.0007643808,All tiles,1
+sonnet,llm_truth_gap,150,-0.53425346,-1.7318899,0.65905149,All tiles,1
+sonnet,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,1
+sonnet,llm_truth_abs_gap,150,11.042915,10.521397,11.573311,All tiles,1
+sonnet,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,1
+terra,signed_gap,150,-3.1627708,-3.7254037,-2.6453865,All tiles,1
+terra,absolute_gap,150,4.0575325,3.6248021,4.5192691,All tiles,1
+terra,bayes_mass,150,0.76740877,0.75540959,0.77989249,All tiles,1
+terra,absolute_mass_gap,150,0.092515764,0.086295981,0.098935938,All tiles,1
+terra,llm_mse,150,205.51759,187.61331,224.68352,All tiles,1
+terra,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,1
+terra,llm_coverage,150,0.7783747,0.75986431,0.79589195,All tiles,1
+terra,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,1
+terra,llm_width,150,28.708558,27.246675,30.165908,All tiles,1
+terra,bayes_width,150,30.040576,28.072529,31.978036,All tiles,1
+terra,excess_mse,150,4.5575254,-11.476664,18.326473,All tiles,1
+terra,coverage_gap,150,-0.0065123012,-0.027712332,0.017092702,All tiles,1
+terra,llm_truth_gap,150,-1.7798225,-2.7502108,-0.82223044,All tiles,1
+terra,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,1
+terra,llm_truth_abs_gap,150,10.229631,9.7192907,10.73131,All tiles,1
+terra,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,1
+All four,signed_gap,150,-2.5101571,-3.0612628,-1.9567961,All tiles,21
+All four,absolute_gap,150,4.5635862,4.2050712,4.9355855,All tiles,21
+All four,bayes_mass,150,0.76552211,0.75162376,0.77973497,All tiles,21
+All four,absolute_mass_gap,150,0.11736357,0.11038915,0.12439419,All tiles,21
+All four,llm_mse,150,231.25067,211.37832,252.5617,All tiles,21
+All four,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,21
+All four,llm_coverage,150,0.74868907,0.73234571,0.76404823,All tiles,21
+All four,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,21
+All four,llm_width,150,28.968111,27.81854,30.081707,All tiles,21
+All four,bayes_width,150,30.040576,28.072529,31.978036,All tiles,21
+All four,excess_mse,150,30.290603,14.329793,45.173781,All tiles,21
+All four,coverage_gap,150,-0.036197936,-0.058166857,-0.012603322,All tiles,21
+All four,llm_truth_gap,150,-1.1272089,-2.2525774,-0.021984655,All tiles,21
+All four,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,21
+All four,llm_truth_abs_gap,150,10.917543,10.401908,11.43238,All tiles,21
+All four,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,21
+haiku,signed_gap,150,-2.2455233,-2.8623786,-1.6816698,All tiles,21
+haiku,absolute_gap,150,4.6718235,4.2588572,5.1155403,All tiles,21
+haiku,bayes_mass,150,0.76758573,0.74912813,0.78578178,All tiles,21
+haiku,absolute_mass_gap,150,0.12652813,0.11651374,0.13800561,All tiles,21
+haiku,llm_mse,150,247.03038,221.01144,275.7684,All tiles,21
+haiku,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,21
+haiku,llm_coverage,150,0.72343447,0.70011226,0.74557142,All tiles,21
+haiku,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,21
+haiku,llm_width,150,28.890194,27.710548,30.083541,All tiles,21
+haiku,bayes_width,150,30.040576,28.072529,31.978036,All tiles,21
+haiku,excess_mse,150,46.070313,26.198943,67.211485,All tiles,21
+haiku,coverage_gap,150,-0.061452535,-0.090642416,-0.032943565,All tiles,21
+haiku,llm_truth_gap,150,-0.86257501,-2.1384362,0.35301711,All tiles,21
+haiku,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,21
+haiku,llm_truth_abs_gap,150,11.303075,10.673071,11.964492,All tiles,21
+haiku,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,21
+luna,signed_gap,150,-2.7497977,-3.589239,-1.8787362,All tiles,21
+luna,absolute_gap,150,5.4362,4.9207459,5.9567536,All tiles,21
+luna,bayes_mass,150,0.72704152,0.71237815,0.74263561,All tiles,21
+luna,absolute_mass_gap,150,0.14476559,0.13512706,0.15453095,All tiles,21
+luna,llm_mse,150,241.82908,220.65225,264.08254,All tiles,21
+luna,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,21
+luna,llm_coverage,150,0.7212095,0.70278248,0.73909009,All tiles,21
+luna,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,21
+luna,llm_width,150,27.639419,26.578029,28.677378,All tiles,21
+luna,bayes_width,150,30.040576,28.072529,31.978036,All tiles,21
+luna,excess_mse,150,40.869016,21.412601,59.572573,All tiles,21
+luna,coverage_gap,150,-0.063677504,-0.087990877,-0.037836506,All tiles,21
+luna,llm_truth_gap,150,-1.3668494,-2.6390346,-0.091464932,All tiles,21
+luna,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,21
+luna,llm_truth_abs_gap,150,11.230566,10.699884,11.751149,All tiles,21
+luna,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,21
+sonnet,signed_gap,150,-1.9633448,-2.5431982,-1.3811655,All tiles,21
+sonnet,absolute_gap,150,4.2126098,3.8739707,4.5655093,All tiles,21
+sonnet,bayes_mass,150,0.79830432,0.78157734,0.81514504,All tiles,21
+sonnet,absolute_mass_gap,150,0.10300736,0.095417844,0.11065853,All tiles,21
+sonnet,llm_mse,150,231.53191,211.62858,253.25872,All tiles,21
+sonnet,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,21
+sonnet,llm_coverage,150,0.77027109,0.75227215,0.78683084,All tiles,21
+sonnet,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,21
+sonnet,llm_width,150,30.543931,29.419612,31.622562,All tiles,21
+sonnet,bayes_width,150,30.040576,28.072529,31.978036,All tiles,21
+sonnet,excess_mse,150,30.571845,15.915984,43.43524,All tiles,21
+sonnet,coverage_gap,150,-0.014615918,-0.037311588,0.0097724584,All tiles,21
+sonnet,llm_truth_gap,150,-0.58039656,-1.7514383,0.58832619,All tiles,21
+sonnet,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,21
+sonnet,llm_truth_abs_gap,150,11.002466,10.480619,11.53339,All tiles,21
+sonnet,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,21
+terra,signed_gap,150,-3.0819627,-3.6642815,-2.5668004,All tiles,21
+terra,absolute_gap,150,3.9337116,3.5156079,4.4041893,All tiles,21
+terra,bayes_mass,150,0.76915687,0.75545475,0.78353067,All tiles,21
+terra,absolute_mass_gap,150,0.095153215,0.087388993,0.10307675,All tiles,21
+terra,llm_mse,150,204.6113,187.05158,223.27853,All tiles,21
+terra,bayes_mse,150,200.96007,180.53123,224.0219,All tiles,21
+terra,llm_coverage,150,0.77984122,0.75876566,0.79944247,All tiles,21
+terra,bayes_coverage,150,0.784887,0.75284147,0.81315636,All tiles,21
+terra,llm_width,150,28.798901,27.243267,30.346336,All tiles,21
+terra,bayes_width,150,30.040576,28.072529,31.978036,All tiles,21
+terra,excess_mse,150,3.6512359,-11.918222,16.94003,All tiles,21
+terra,coverage_gap,150,-0.0050457857,-0.029379455,0.020645022,All tiles,21
+terra,llm_truth_gap,150,-1.6990144,-2.6975554,-0.70580533,All tiles,21
+terra,bayes_truth_gap,150,1.3829483,0.31905848,2.473448,All tiles,21
+terra,llm_truth_abs_gap,150,10.134066,9.6347313,10.610302,All tiles,21
+terra,bayes_truth_abs_gap,150,10.2034,9.6483938,10.783851,All tiles,21
+All four,signed_gap,150,0.1605438,0.015963279,0.339109,Revealed,both
+All four,absolute_gap,150,0.78592603,0.53554718,1.08686,Revealed,both
+All four,bayes_mass,150,0.9009669,0.87588083,0.92389839,Revealed,both
+All four,absolute_mass_gap,150,0.14884296,0.14084046,0.15723262,Revealed,both
+All four,llm_mse,150,1.7382203,1.486408,2.0183062,Revealed,both
+All four,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,both
+All four,llm_coverage,150,0.98418397,0.97993596,0.9879875,Revealed,both
+All four,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,both
+All four,llm_width,150,11.037083,10.497643,11.540989,Revealed,both
+All four,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,both
+All four,excess_mse,150,-2.3263621,-4.8110244,-0.4721178,Revealed,both
+All four,coverage_gap,150,0.050764919,0.032567907,0.07060271,Revealed,both
+All four,llm_truth_gap,150,0.083830378,-0.018555225,0.18161795,Revealed,both
+All four,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,both
+All four,llm_truth_abs_gap,150,0.70894089,0.65007203,0.76735193,Revealed,both
+All four,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,both
+haiku,signed_gap,150,0.14939796,-0.0027963664,0.33043512,Revealed,both
+haiku,absolute_gap,150,0.83185119,0.58676994,1.125842,Revealed,both
+haiku,bayes_mass,150,0.94527391,0.92526383,0.96295599,Revealed,both
+haiku,absolute_mass_gap,150,0.1652437,0.15616398,0.17411752,Revealed,both
+haiku,llm_mse,150,1.9819199,1.6196225,2.4038027,Revealed,both
+haiku,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,both
+haiku,llm_coverage,150,0.99848723,0.99612575,0.99989323,Revealed,both
+haiku,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,both
+haiku,llm_width,150,15.716667,14.770819,16.57997,Revealed,both
+haiku,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,both
+haiku,excess_mse,150,-2.0826625,-4.7339698,-0.12703498,Revealed,both
+haiku,coverage_gap,150,0.065068174,0.045903043,0.086565564,Revealed,both
+haiku,llm_truth_gap,150,0.072684545,-0.034689302,0.17394791,Revealed,both
+haiku,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,both
+haiku,llm_truth_abs_gap,150,0.78129823,0.69970001,0.86185053,Revealed,both
+haiku,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,both
+luna,signed_gap,150,0.27856463,0.11713476,0.47020312,Revealed,both
+luna,absolute_gap,150,0.85692225,0.6101472,1.1564253,Revealed,both
+luna,bayes_mass,150,0.85724439,0.82511461,0.88769749,Revealed,both
+luna,absolute_mass_gap,150,0.15554462,0.14727532,0.16584008,Revealed,both
+luna,llm_mse,150,2.4041209,1.6491987,3.4130078,Revealed,both
+luna,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,both
+luna,llm_coverage,150,0.95325996,0.93944778,0.96599707,Revealed,both
+luna,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,both
+luna,llm_width,150,8.66,8.0642014,9.3162924,Revealed,both
+luna,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,both
+luna,excess_mse,150,-1.6604615,-3.887175,0.17427295,Revealed,both
+luna,coverage_gap,150,0.019840903,-0.003834728,0.044691794,Revealed,both
+luna,llm_truth_gap,150,0.20185121,0.087506704,0.3147728,Revealed,both
+luna,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,both
+luna,llm_truth_abs_gap,150,0.77627953,0.69891422,0.85801759,Revealed,both
+luna,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,both
+sonnet,signed_gap,150,0.09981463,-0.037247091,0.27332153,Revealed,both
+sonnet,absolute_gap,150,0.72775175,0.47621084,1.0275192,Revealed,both
+sonnet,bayes_mass,150,0.94157473,0.9202686,0.96052733,Revealed,both
+sonnet,absolute_mass_gap,150,0.16040665,0.14949493,0.1709538,Revealed,both
+sonnet,llm_mse,150,1.3502322,1.203349,1.5306082,Revealed,both
+sonnet,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,both
+sonnet,llm_coverage,150,0.99999552,0.99998923,0.99999958,Revealed,both
+sonnet,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,both
+sonnet,llm_width,150,14.2025,13.52851,14.860011,Revealed,both
+sonnet,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,both
+sonnet,excess_mse,150,-2.7143502,-5.3192072,-0.83577226,Revealed,both
+sonnet,coverage_gap,150,0.066576467,0.047575876,0.087847948,Revealed,both
+sonnet,llm_truth_gap,150,0.023101212,-0.093456668,0.13254461,Revealed,both
+sonnet,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,both
+sonnet,llm_truth_abs_gap,150,0.66379981,0.60445215,0.7281107,Revealed,both
+sonnet,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,both
+terra,signed_gap,150,0.11439796,-0.038927093,0.30105307,Revealed,both
+terra,absolute_gap,150,0.72717891,0.46107477,1.0473875,Revealed,both
+terra,bayes_mass,150,0.85977458,0.83067756,0.88639632,Revealed,both
+terra,absolute_mass_gap,150,0.11417688,0.10314282,0.12545352,Revealed,both
+terra,llm_mse,150,1.2166081,1.1160263,1.3217939,Revealed,both
+terra,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,both
+terra,llm_coverage,150,0.98499318,0.97489982,0.99225844,Revealed,both
+terra,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,both
+terra,llm_width,150,5.5691667,5.202167,5.913275,Revealed,both
+terra,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,both
+terra,excess_mse,150,-2.8479743,-5.4682721,-0.94292663,Revealed,both
+terra,coverage_gap,150,0.051574132,0.036415126,0.068277521,Revealed,both
+terra,llm_truth_gap,150,0.037684545,-0.068459666,0.1397442,Revealed,both
+terra,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,both
+terra,llm_truth_abs_gap,150,0.61438599,0.55850436,0.67103283,Revealed,both
+terra,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,both
+All four,signed_gap,150,0.1546063,0.01109919,0.33529859,Revealed,1
+All four,absolute_gap,150,0.78151602,0.53270898,1.0779329,Revealed,1
+All four,bayes_mass,150,0.90087139,0.8757222,0.92381857,Revealed,1
+All four,absolute_mass_gap,150,0.14765645,0.13964563,0.15623296,Revealed,1
+All four,llm_mse,150,1.7984821,1.4749241,2.1996366,Revealed,1
+All four,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,1
+All four,llm_coverage,150,0.98455204,0.97942656,0.98907676,Revealed,1
+All four,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,1
+All four,llm_width,150,11.025417,10.472945,11.567779,Revealed,1
+All four,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,1
+All four,excess_mse,150,-2.2661003,-4.6205655,-0.48763793,Revealed,1
+All four,coverage_gap,150,0.05113299,0.03251517,0.071348525,Revealed,1
+All four,llm_truth_gap,150,0.077892878,-0.018802737,0.17435974,Revealed,1
+All four,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,1
+All four,llm_truth_abs_gap,150,0.71519112,0.6523554,0.77951723,Revealed,1
+All four,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,1
+haiku,signed_gap,150,0.12939796,-0.030987648,0.31724747,Revealed,1
+haiku,absolute_gap,150,0.81918213,0.57341908,1.1133919,Revealed,1
+haiku,bayes_mass,150,0.94545848,0.9258562,0.96301322,Revealed,1
+haiku,absolute_mass_gap,150,0.16423348,0.15462408,0.17339604,Revealed,1
+haiku,llm_mse,150,1.9614109,1.4772871,2.6315706,Revealed,1
+haiku,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,1
+haiku,llm_coverage,150,0.99967959,0.99930459,0.99994467,Revealed,1
+haiku,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,1
+haiku,llm_width,150,15.608333,14.675143,16.462222,Revealed,1
+haiku,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,1
+haiku,excess_mse,150,-2.1031716,-4.8242935,-0.090182601,Revealed,1
+haiku,coverage_gap,150,0.06626054,0.047406356,0.087382398,Revealed,1
+haiku,llm_truth_gap,150,0.052684545,-0.052289571,0.15749399,Revealed,1
+haiku,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,1
+haiku,llm_truth_abs_gap,150,0.77086331,0.67822575,0.87318784,Revealed,1
+haiku,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,1
+luna,signed_gap,150,0.2777313,0.11225884,0.47571568,Revealed,1
+luna,absolute_gap,150,0.85130953,0.61095273,1.1341454,Revealed,1
+luna,bayes_mass,150,0.8576025,0.82328339,0.88907263,Revealed,1
+luna,absolute_mass_gap,150,0.15214577,0.1421978,0.16495863,Revealed,1
+luna,llm_mse,150,2.6926936,1.7232011,4.109938,Revealed,1
+luna,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,1
+luna,llm_coverage,150,0.95338132,0.9345299,0.96984265,Revealed,1
+luna,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,1
+luna,llm_width,150,8.8666667,8.13077,9.7062159,Revealed,1
+luna,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,1
+luna,excess_mse,150,-1.3718888,-3.1566005,0.12667121,Revealed,1
+luna,coverage_gap,150,0.019962269,-0.0071734622,0.047267949,Revealed,1
+luna,llm_truth_gap,150,0.20101788,0.077543842,0.3248016,Revealed,1
+luna,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,1
+luna,llm_truth_abs_gap,150,0.81354924,0.71699153,0.92104495,Revealed,1
+luna,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,1
+sonnet,signed_gap,150,0.095231297,-0.047323375,0.27474913,Revealed,1
+sonnet,absolute_gap,150,0.73249542,0.47808738,1.0373955,Revealed,1
+sonnet,bayes_mass,150,0.941656,0.92066878,0.96035818,Revealed,1
+sonnet,absolute_mass_gap,150,0.16029485,0.14918757,0.17091829,Revealed,1
+sonnet,llm_mse,150,1.3289496,1.1852355,1.5038004,Revealed,1
+sonnet,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,1
+sonnet,llm_coverage,150,0.99999429,0.99998608,0.99999961,Revealed,1
+sonnet,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,1
+sonnet,llm_width,150,14.135,13.393097,14.872742,Revealed,1
+sonnet,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,1
+sonnet,excess_mse,150,-2.7356328,-5.3622896,-0.84538445,Revealed,1
+sonnet,coverage_gap,150,0.066575235,0.047576232,0.087846761,Revealed,1
+sonnet,llm_truth_gap,150,0.018517878,-0.099534086,0.13121318,Revealed,1
+sonnet,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,1
+sonnet,llm_truth_abs_gap,150,0.66458658,0.60185959,0.73120286,Revealed,1
+sonnet,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,1
+terra,signed_gap,150,0.11606463,-0.035735678,0.30255306,Revealed,1
+terra,absolute_gap,150,0.723077,0.45713135,1.0443116,Revealed,1
+terra,bayes_mass,150,0.85876856,0.82938508,0.88541353,Revealed,1
+terra,absolute_mass_gap,150,0.11395171,0.10304169,0.12524928,Revealed,1
+terra,llm_mse,150,1.2108745,1.1114567,1.3146079,Revealed,1
+terra,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,1
+terra,llm_coverage,150,0.98515297,0.97516324,0.99240376,Revealed,1
+terra,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,1
+terra,llm_width,150,5.4916667,5.1385245,5.8283733,Revealed,1
+terra,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,1
+terra,excess_mse,150,-2.853708,-5.4710024,-0.94860042,Revealed,1
+terra,coverage_gap,150,0.051733915,0.036570879,0.068290672,Revealed,1
+terra,llm_truth_gap,150,0.039351212,-0.065959273,0.14132989,Revealed,1
+terra,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,1
+terra,llm_truth_abs_gap,150,0.61176533,0.55616273,0.6678608,Revealed,1
+terra,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,1
+All four,signed_gap,150,0.1664813,0.019673845,0.34443346,Revealed,21
+All four,absolute_gap,150,0.79033603,0.5367943,1.0979741,Revealed,21
+All four,bayes_mass,150,0.90106242,0.87571024,0.92416366,Revealed,21
+All four,absolute_mass_gap,150,0.15002947,0.14182333,0.15844881,Revealed,21
+All four,llm_mse,150,1.6779584,1.4128812,2.0126786,Revealed,21
+All four,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,21
+All four,llm_coverage,150,0.9838159,0.97951576,0.98775591,Revealed,21
+All four,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,21
+All four,llm_width,150,11.04875,10.499545,11.560755,Revealed,21
+All four,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,21
+All four,excess_mse,150,-2.386624,-5.0234602,-0.45089481,Revealed,21
+All four,coverage_gap,150,0.050396849,0.032228151,0.070254852,Revealed,21
+All four,llm_truth_gap,150,0.089767878,-0.021293806,0.19265836,Revealed,21
+All four,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,21
+All four,llm_truth_abs_gap,150,0.70269067,0.64473509,0.76023475,Revealed,21
+All four,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,21
+haiku,signed_gap,150,0.16939796,0.0037401255,0.35967166,Revealed,21
+haiku,absolute_gap,150,0.84452025,0.59006924,1.1468671,Revealed,21
+haiku,bayes_mass,150,0.94508934,0.92449936,0.96328653,Revealed,21
+haiku,absolute_mass_gap,150,0.16625391,0.15728843,0.17519077,Revealed,21
+haiku,llm_mse,150,2.0024289,1.6181475,2.4695381,Revealed,21
+haiku,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,21
+haiku,llm_coverage,150,0.99729486,0.992509,0.99997287,Revealed,21
+haiku,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,21
+haiku,llm_width,150,15.825,14.769328,16.804639,Revealed,21
+haiku,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,21
+haiku,excess_mse,150,-2.0621535,-4.6739471,-0.10322032,Revealed,21
+haiku,coverage_gap,150,0.063875809,0.043775993,0.085956746,Revealed,21
+haiku,llm_truth_gap,150,0.092684545,-0.043163628,0.22064611,Revealed,21
+haiku,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,21
+haiku,llm_truth_abs_gap,150,0.79173315,0.71021849,0.87278023,Revealed,21
+haiku,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,21
+luna,signed_gap,150,0.27939796,0.10822992,0.47189614,Revealed,21
+luna,absolute_gap,150,0.86253497,0.60879187,1.1838253,Revealed,21
+luna,bayes_mass,150,0.85688628,0.82497792,0.88786067,Revealed,21
+luna,absolute_mass_gap,150,0.15894347,0.14989023,0.16882932,Revealed,21
+luna,llm_mse,150,2.1155482,1.3887924,3.3892381,Revealed,21
+luna,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,21
+luna,llm_coverage,150,0.95313859,0.93934162,0.96654369,Revealed,21
+luna,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,21
+luna,llm_width,150,8.4533333,7.8024351,9.1341946,Revealed,21
+luna,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,21
+luna,excess_mse,150,-1.9490342,-4.7659554,0.39923465,Revealed,21
+luna,coverage_gap,150,0.019719538,-0.0037062092,0.044179247,Revealed,21
+luna,llm_truth_gap,150,0.20268455,0.079767801,0.32752216,Revealed,21
+luna,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,21
+luna,llm_truth_abs_gap,150,0.73900981,0.66239739,0.82612726,Revealed,21
+luna,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,21
+sonnet,signed_gap,150,0.10439796,-0.029979534,0.27365893,Revealed,21
+sonnet,absolute_gap,150,0.72300808,0.47408664,1.0209244,Revealed,21
+sonnet,bayes_mass,150,0.94149346,0.91984778,0.96080534,Revealed,21
+sonnet,absolute_mass_gap,150,0.16051845,0.14970852,0.17113082,Revealed,21
+sonnet,llm_mse,150,1.3715147,1.2103497,1.567176,Revealed,21
+sonnet,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,21
+sonnet,llm_coverage,150,0.99999675,0.99999096,0.99999988,Revealed,21
+sonnet,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,21
+sonnet,llm_width,150,14.27,13.607826,14.925004,Revealed,21
+sonnet,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,21
+sonnet,excess_mse,150,-2.6930677,-5.2884306,-0.82978124,Revealed,21
+sonnet,coverage_gap,150,0.066577699,0.04757552,0.0878491,Revealed,21
+sonnet,llm_truth_gap,150,0.027684545,-0.090831659,0.13542998,Revealed,21
+sonnet,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,21
+sonnet,llm_truth_abs_gap,150,0.66301304,0.6014072,0.72733778,Revealed,21
+sonnet,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,21
+terra,signed_gap,150,0.1127313,-0.041716413,0.30027314,Revealed,21
+terra,absolute_gap,150,0.73128082,0.46568136,1.0506598,Revealed,21
+terra,bayes_mass,150,0.8607806,0.83190979,0.88721394,Revealed,21
+terra,absolute_mass_gap,150,0.11440204,0.10310977,0.12593282,Revealed,21
+terra,llm_mse,150,1.2223418,1.1204329,1.3295577,Revealed,21
+terra,bayes_mse,150,4.0645824,2.1515343,6.6934546,Revealed,21
+terra,llm_coverage,150,0.9848334,0.97382411,0.99282869,Revealed,21
+terra,bayes_coverage,150,0.93341905,0.91214664,0.95241952,Revealed,21
+terra,llm_width,150,5.6466667,5.2576678,6.0129185,Revealed,21
+terra,bayes_width,150,6.2866667,4.9548458,7.7484069,Revealed,21
+terra,excess_mse,150,-2.8422406,-5.4639127,-0.93750972,Revealed,21
+terra,coverage_gap,150,0.051414349,0.035630884,0.068714308,Revealed,21
+terra,llm_truth_gap,150,0.036017878,-0.072595055,0.1404001,Revealed,21
+terra,bayes_truth_gap,150,-0.07671342,-0.26354715,0.090514393,Revealed,21
+terra,llm_truth_abs_gap,150,0.61700666,0.56049578,0.67453504,Revealed,21
+terra,bayes_truth_abs_gap,150,1.0398674,0.80747748,1.3269332,Revealed,21
+All four,signed_gap,150,0.32926229,-0.13262989,0.77920035,Adjacent,both
+All four,absolute_gap,150,3.7097181,3.4165777,3.9877991,Adjacent,both
+All four,bayes_mass,150,0.76804824,0.75159166,0.78462925,Adjacent,both
+All four,absolute_mass_gap,150,0.10013508,0.094187392,0.10648914,Adjacent,both
+All four,llm_mse,150,120.5671,100.05434,142.19438,Adjacent,both
+All four,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,both
+All four,llm_coverage,150,0.80228808,0.76346879,0.84005515,Adjacent,both
+All four,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,both
+All four,llm_width,150,27.146667,25.882592,28.349719,Adjacent,both
+All four,bayes_width,150,27.44,25.352298,29.450738,Adjacent,both
+All four,excess_mse,150,24.123675,13.889115,35.452325,Adjacent,both
+All four,coverage_gap,150,-0.042126452,-0.075383163,-0.0062043439,Adjacent,both
+All four,llm_truth_gap,150,3.5988896,2.3597222,4.8329108,Adjacent,both
+All four,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,both
+All four,llm_truth_abs_gap,150,8.5845384,7.7749024,9.3878627,Adjacent,both
+All four,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,both
+haiku,signed_gap,150,1.7857206,1.2228428,2.3363467,Adjacent,both
+haiku,absolute_gap,150,3.8240039,3.3401696,4.3177743,Adjacent,both
+haiku,bayes_mass,150,0.7784369,0.75703202,0.79974797,Adjacent,both
+haiku,absolute_mass_gap,150,0.098438546,0.09050633,0.10739447,Adjacent,both
+haiku,llm_mse,150,136.85756,110.57434,164.80244,Adjacent,both
+haiku,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,both
+haiku,llm_coverage,150,0.77200851,0.72499371,0.81976997,Adjacent,both
+haiku,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,both
+haiku,llm_width,150,27.83,26.497525,29.070285,Adjacent,both
+haiku,bayes_width,150,27.44,25.352298,29.450738,Adjacent,both
+haiku,excess_mse,150,40.414139,24.674975,58.421225,Adjacent,both
+haiku,coverage_gap,150,-0.072406015,-0.10757871,-0.035745056,Adjacent,both
+haiku,llm_truth_gap,150,5.0553479,3.6796965,6.4419415,Adjacent,both
+haiku,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,both
+haiku,llm_truth_abs_gap,150,9.2162321,8.2163261,10.219909,Adjacent,both
+haiku,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,both
+luna,signed_gap,150,0.49322062,-0.15649081,1.1529046,Adjacent,both
+luna,absolute_gap,150,4.1604126,3.7952663,4.5125129,Adjacent,both
+luna,bayes_mass,150,0.77440333,0.75456419,0.79460425,Adjacent,both
+luna,absolute_mass_gap,150,0.11188264,0.10409678,0.12043227,Adjacent,both
+luna,llm_mse,150,132.04329,111.44554,153.60651,Adjacent,both
+luna,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,both
+luna,llm_coverage,150,0.80254889,0.76520624,0.83960511,Adjacent,both
+luna,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,both
+luna,llm_width,150,28.699167,27.478018,29.864451,Adjacent,both
+luna,bayes_width,150,27.44,25.352298,29.450738,Adjacent,both
+luna,excess_mse,150,35.599864,22.974632,48.807376,Adjacent,both
+luna,coverage_gap,150,-0.041865635,-0.080880274,-0.0014342832,Adjacent,both
+luna,llm_truth_gap,150,3.7628479,2.4303982,5.0803446,Adjacent,both
+luna,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,both
+luna,llm_truth_abs_gap,150,9.1066083,8.321207,9.8983326,Adjacent,both
+luna,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,both
+sonnet,signed_gap,150,0.79655395,0.20648902,1.393281,Adjacent,both
+sonnet,absolute_gap,150,3.5374235,3.14982,3.9171116,Adjacent,both
+sonnet,bayes_mass,150,0.80576092,0.78483325,0.82724818,Adjacent,both
+sonnet,absolute_mass_gap,150,0.088098384,0.080066691,0.096302566,Adjacent,both
+sonnet,llm_mse,150,122.56779,100.64838,145.44214,Adjacent,both
+sonnet,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,both
+sonnet,llm_coverage,150,0.82904406,0.78876016,0.8678624,Adjacent,both
+sonnet,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,both
+sonnet,llm_width,150,29.0225,27.72946,30.269907,Adjacent,both
+sonnet,bayes_width,150,27.44,25.352298,29.450738,Adjacent,both
+sonnet,excess_mse,150,26.124365,14.64168,38.66273,Adjacent,both
+sonnet,coverage_gap,150,-0.015370473,-0.050816592,0.021190522,Adjacent,both
+sonnet,llm_truth_gap,150,4.0661812,2.7478518,5.3672016,Adjacent,both
+sonnet,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,both
+sonnet,llm_truth_abs_gap,150,8.6721553,7.8387563,9.4970947,Adjacent,both
+sonnet,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,both
+terra,signed_gap,150,-1.758446,-2.3149038,-1.2123752,Adjacent,both
+terra,absolute_gap,150,3.3170325,2.9652293,3.6650012,Adjacent,both
+terra,bayes_mass,150,0.7135918,0.70225885,0.72515192,Adjacent,both
+terra,absolute_mass_gap,150,0.10212074,0.094511203,0.11032279,Adjacent,both
+terra,llm_mse,150,90.799756,71.980955,111.11725,Adjacent,both
+terra,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,both
+terra,llm_coverage,150,0.80555084,0.7617654,0.84729024,Adjacent,both
+terra,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,both
+terra,llm_width,150,23.035,21.543622,24.543011,Adjacent,both
+terra,bayes_width,150,27.44,25.352298,29.450738,Adjacent,both
+terra,excess_mse,150,-5.6436687,-18.367927,6.828061,Adjacent,both
+terra,coverage_gap,150,-0.038863686,-0.082574258,0.0066079905,Adjacent,both
+terra,llm_truth_gap,150,1.5111812,0.39649877,2.6298674,Adjacent,both
+terra,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,both
+terra,llm_truth_abs_gap,150,7.3431578,6.4792273,8.2199382,Adjacent,both
+terra,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,both
+All four,signed_gap,150,0.33780395,-0.12895847,0.78587796,Adjacent,1
+All four,absolute_gap,150,3.7030946,3.4071492,3.9814394,Adjacent,1
+All four,bayes_mass,150,0.76673093,0.74988331,0.78356704,Adjacent,1
+All four,absolute_mass_gap,150,0.10129373,0.095263902,0.10767365,Adjacent,1
+All four,llm_mse,150,120.83079,99.929637,142.52791,Adjacent,1
+All four,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,1
+All four,llm_coverage,150,0.80216299,0.76423848,0.83916699,Adjacent,1
+All four,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,1
+All four,llm_width,150,27.085833,25.853289,28.269278,Adjacent,1
+All four,bayes_width,150,27.44,25.352298,29.450738,Adjacent,1
+All four,excess_mse,150,24.387361,14.163327,35.939283,Adjacent,1
+All four,coverage_gap,150,-0.042251543,-0.07724719,-0.005120518,Adjacent,1
+All four,llm_truth_gap,150,3.6074312,2.3690516,4.8305276,Adjacent,1
+All four,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,1
+All four,llm_truth_abs_gap,150,8.5820587,7.770438,9.3847468,Adjacent,1
+All four,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,1
+haiku,signed_gap,150,1.8198873,1.234353,2.383126,Adjacent,1
+haiku,absolute_gap,150,3.8126787,3.3121726,4.3253189,Adjacent,1
+haiku,bayes_mass,150,0.77540444,0.75352963,0.7970674,Adjacent,1
+haiku,absolute_mass_gap,150,0.10228215,0.094533149,0.11061827,Adjacent,1
+haiku,llm_mse,150,137.76499,110.31778,166.88055,Adjacent,1
+haiku,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,1
+haiku,llm_coverage,150,0.77236658,0.72450251,0.81963616,Adjacent,1
+haiku,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,1
+haiku,llm_width,150,27.683333,26.388226,28.888894,Adjacent,1
+haiku,bayes_width,150,27.44,25.352298,29.450738,Adjacent,1
+haiku,excess_mse,150,41.32157,24.200541,61.049251,Adjacent,1
+haiku,coverage_gap,150,-0.072047952,-0.10970109,-0.033002341,Adjacent,1
+haiku,llm_truth_gap,150,5.0895146,3.7038185,6.4669447,Adjacent,1
+haiku,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,1
+haiku,llm_truth_abs_gap,150,9.2062175,8.1753531,10.216748,Adjacent,1
+haiku,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,1
+luna,signed_gap,150,0.41322062,-0.22307725,1.0531139,Adjacent,1
+luna,absolute_gap,150,4.1409752,3.75992,4.5074276,Adjacent,1
+luna,bayes_mass,150,0.77814973,0.75680896,0.7996351,Adjacent,1
+luna,absolute_mass_gap,150,0.11091713,0.10330829,0.11927856,Adjacent,1
+luna,llm_mse,150,131.70365,110.58137,153.51969,Adjacent,1
+luna,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,1
+luna,llm_coverage,150,0.81069668,0.77081068,0.84849122,Adjacent,1
+luna,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,1
+luna,llm_width,150,28.928333,27.686657,30.132385,Adjacent,1
+luna,bayes_width,150,27.44,25.352298,29.450738,Adjacent,1
+luna,excess_mse,150,35.26022,22.786821,48.14399,Adjacent,1
+luna,coverage_gap,150,-0.03371785,-0.076106546,0.010902215,Adjacent,1
+luna,llm_truth_gap,150,3.6828479,2.338641,5.0026325,Adjacent,1
+luna,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,1
+luna,llm_truth_abs_gap,150,9.0707853,8.2715581,9.8677702,Adjacent,1
+luna,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,1
+sonnet,signed_gap,150,0.82155395,0.22382717,1.4217507,Adjacent,1
+sonnet,absolute_gap,150,3.5166062,3.1257127,3.9018324,Adjacent,1
+sonnet,bayes_mass,150,0.80129842,0.78032366,0.82280162,Adjacent,1
+sonnet,absolute_mass_gap,150,0.089406057,0.081236596,0.097682999,Adjacent,1
+sonnet,llm_mse,150,122.66599,100.81961,145.53631,Adjacent,1
+sonnet,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,1
+sonnet,llm_coverage,150,0.82480152,0.78378479,0.86514873,Adjacent,1
+sonnet,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,1
+sonnet,llm_width,150,28.771667,27.451464,30.057199,Adjacent,1
+sonnet,bayes_width,150,27.44,25.352298,29.450738,Adjacent,1
+sonnet,excess_mse,150,26.222563,14.642107,38.928892,Adjacent,1
+sonnet,coverage_gap,150,-0.019613013,-0.057016979,0.020012051,Adjacent,1
+sonnet,llm_truth_gap,150,4.0911812,2.7726353,5.3723745,Adjacent,1
+sonnet,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,1
+sonnet,llm_truth_abs_gap,150,8.6689288,7.8299955,9.4981388,Adjacent,1
+sonnet,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,1
+terra,signed_gap,150,-1.703446,-2.2532566,-1.1739543,Adjacent,1
+terra,absolute_gap,150,3.3421183,3.0042628,3.6889538,Adjacent,1
+terra,bayes_mass,150,0.71207112,0.70120575,0.72315975,Adjacent,1
+terra,absolute_mass_gap,150,0.10256957,0.094954425,0.11077632,Adjacent,1
+terra,llm_mse,150,91.188515,72.468238,111.30013,Adjacent,1
+terra,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,1
+terra,llm_coverage,150,0.80078717,0.75821032,0.84123256,Adjacent,1
+terra,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,1
+terra,llm_width,150,22.96,21.45208,24.444272,Adjacent,1
+terra,bayes_width,150,27.44,25.352298,29.450738,Adjacent,1
+terra,excess_mse,150,-5.2549098,-17.794196,7.0106904,Adjacent,1
+terra,coverage_gap,150,-0.043627355,-0.087240591,0.0016944819,Adjacent,1
+terra,llm_truth_gap,150,1.5661812,0.4299571,2.6839766,Adjacent,1
+terra,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,1
+terra,llm_truth_abs_gap,150,7.3823034,6.5304454,8.2459752,Adjacent,1
+terra,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,1
+All four,signed_gap,150,0.32072062,-0.15318132,0.78014728,Adjacent,21
+All four,absolute_gap,150,3.7163417,3.4161863,4.0020509,Adjacent,21
+All four,bayes_mass,150,0.76936555,0.75292993,0.78607784,Adjacent,21
+All four,absolute_mass_gap,150,0.098976426,0.092848786,0.10553746,Adjacent,21
+All four,llm_mse,150,120.30341,100.00851,141.62162,Adjacent,21
+All four,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,21
+All four,llm_coverage,150,0.80241317,0.76265022,0.84085366,Adjacent,21
+All four,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,21
+All four,llm_width,150,27.2075,25.901262,28.446265,Adjacent,21
+All four,bayes_width,150,27.44,25.352298,29.450738,Adjacent,21
+All four,excess_mse,150,23.85999,13.366695,35.04811,Adjacent,21
+All four,coverage_gap,150,-0.042001362,-0.074485812,-0.0075440701,Adjacent,21
+All four,llm_truth_gap,150,3.5903479,2.3487351,4.8334237,Adjacent,21
+All four,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,21
+All four,llm_truth_abs_gap,150,8.587018,7.7705967,9.3820638,Adjacent,21
+All four,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,21
+haiku,signed_gap,150,1.751554,1.173136,2.3221256,Adjacent,21
+haiku,absolute_gap,150,3.8353291,3.3404842,4.3398171,Adjacent,21
+haiku,bayes_mass,150,0.78146936,0.75938397,0.80306693,Adjacent,21
+haiku,absolute_mass_gap,150,0.094594943,0.085463072,0.10521864,Adjacent,21
+haiku,llm_mse,150,135.95013,110.40012,162.81165,Adjacent,21
+haiku,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,21
+haiku,llm_coverage,150,0.77165045,0.72214081,0.82142019,Adjacent,21
+haiku,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,21
+haiku,llm_width,150,27.976667,26.568478,29.298277,Adjacent,21
+haiku,bayes_width,150,27.44,25.352298,29.450738,Adjacent,21
+haiku,excess_mse,150,39.506709,24.413223,56.145577,Adjacent,21
+haiku,coverage_gap,150,-0.072764078,-0.10826556,-0.035287791,Adjacent,21
+haiku,llm_truth_gap,150,5.0211812,3.6224383,6.4208323,Adjacent,21
+haiku,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,21
+haiku,llm_truth_abs_gap,150,9.2262466,8.2355483,10.233206,Adjacent,21
+haiku,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,21
+luna,signed_gap,150,0.57322062,-0.12156456,1.2824299,Adjacent,21
+luna,absolute_gap,150,4.17985,3.793125,4.5693237,Adjacent,21
+luna,bayes_mass,150,0.77065692,0.75135845,0.7900968,Adjacent,21
+luna,absolute_mass_gap,150,0.11284815,0.10372196,0.12259633,Adjacent,21
+luna,llm_mse,150,132.38293,111.50301,154.47008,Adjacent,21
+luna,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,21
+luna,llm_coverage,150,0.79440111,0.75384421,0.8345155,Adjacent,21
+luna,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,21
+luna,llm_width,150,28.47,27.184362,29.678179,Adjacent,21
+luna,bayes_width,150,27.44,25.352298,29.450738,Adjacent,21
+luna,excess_mse,150,35.939509,22.085476,50.42715,Adjacent,21
+luna,coverage_gap,150,-0.050013419,-0.089168437,-0.0094088566,Adjacent,21
+luna,llm_truth_gap,150,3.8428479,2.5024825,5.2053673,Adjacent,21
+luna,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,21
+luna,llm_truth_abs_gap,150,9.1424312,8.3136987,9.9669855,Adjacent,21
+luna,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,21
+sonnet,signed_gap,150,0.77155395,0.17202398,1.3776093,Adjacent,21
+sonnet,absolute_gap,150,3.5582408,3.1566103,3.9508406,Adjacent,21
+sonnet,bayes_mass,150,0.81022343,0.78905472,0.83177137,Adjacent,21
+sonnet,absolute_mass_gap,150,0.08679071,0.078541501,0.095200487,Adjacent,21
+sonnet,llm_mse,150,122.46959,100.07484,145.6912,Adjacent,21
+sonnet,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,21
+sonnet,llm_coverage,150,0.8332866,0.79228805,0.87187162,Adjacent,21
+sonnet,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,21
+sonnet,llm_width,150,29.273333,27.994234,30.509565,Adjacent,21
+sonnet,bayes_width,150,27.44,25.352298,29.450738,Adjacent,21
+sonnet,excess_mse,150,26.026168,14.215646,38.696478,Adjacent,21
+sonnet,coverage_gap,150,-0.011127933,-0.045681333,0.023638775,Adjacent,21
+sonnet,llm_truth_gap,150,4.0411812,2.7171916,5.3821904,Adjacent,21
+sonnet,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,21
+sonnet,llm_truth_abs_gap,150,8.6753818,7.824533,9.5041708,Adjacent,21
+sonnet,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,21
+terra,signed_gap,150,-1.813446,-2.3949278,-1.2396167,Adjacent,21
+terra,absolute_gap,150,3.2919468,2.9232823,3.6468648,Adjacent,21
+terra,bayes_mass,150,0.71511248,0.70224587,0.72810951,Adjacent,21
+terra,absolute_mass_gap,150,0.1016719,0.092972731,0.11092292,Adjacent,21
+terra,llm_mse,150,90.410997,71.570016,110.95014,Adjacent,21
+terra,bayes_mse,150,96.443425,78.762096,114.1464,Adjacent,21
+terra,llm_coverage,150,0.81031451,0.76431698,0.85362927,Adjacent,21
+terra,bayes_coverage,150,0.84441453,0.79712028,0.88763844,Adjacent,21
+terra,llm_width,150,23.11,21.58776,24.662275,Adjacent,21
+terra,bayes_width,150,27.44,25.352298,29.450738,Adjacent,21
+terra,excess_mse,150,-6.0324277,-19.208478,6.7997395,Adjacent,21
+terra,coverage_gap,150,-0.034100018,-0.078521032,0.01145644,Adjacent,21
+terra,llm_truth_gap,150,1.4561812,0.35249987,2.5761257,Adjacent,21
+terra,bayes_truth_gap,150,3.2696273,2.1412745,4.4539292,Adjacent,21
+terra,llm_truth_abs_gap,150,7.3040123,6.427365,8.1991973,Adjacent,21
+terra,bayes_truth_abs_gap,150,7.7005508,6.8766055,8.5246914,Adjacent,21
+All four,signed_gap,150,-3.9732314,-4.702192,-3.2531567,Farther,both
+All four,absolute_gap,150,5.8376138,5.3372569,6.3787604,Farther,both
+All four,bayes_mass,150,0.7272616,0.7118639,0.74335507,Farther,both
+All four,absolute_mass_gap,150,0.11346274,0.10447136,0.12259938,Farther,both
+All four,llm_mse,150,324.2291,296.6579,354.75428,Farther,both
+All four,bayes_mse,150,281.33354,252.91319,313.86992,Farther,both
+All four,llm_coverage,150,0.66715404,0.64530521,0.68730327,Farther,both
+All four,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,both
+All four,llm_width,150,34.257458,32.93685,35.557463,Farther,both
+All four,bayes_width,150,37.159484,34.872318,39.41915,Farther,both
+All four,excess_mse,150,42.895565,20.214153,64.108726,Farther,both
+All four,coverage_gap,150,-0.060147863,-0.084839291,-0.03392597,Farther,both
+All four,llm_truth_gap,150,-2.7805088,-4.311989,-1.2787548,Farther,both
+All four,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,both
+All four,llm_truth_abs_gap,150,14.375009,13.715863,15.053632,Farther,both
+All four,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,both
+haiku,signed_gap,150,-4.2168291,-5.0142995,-3.458561,Farther,both
+haiku,absolute_gap,150,6.0744241,5.5160615,6.6853043,Farther,both
+haiku,bayes_mass,150,0.70978782,0.68895789,0.73039913,Farther,both
+haiku,absolute_mass_gap,150,0.12777961,0.11446378,0.1425483,Farther,both
+haiku,llm_mse,150,344.69094,309.07559,384.08888,Farther,both
+haiku,bayes_mse,150,281.33354,252.91319,313.86992,Farther,both
+haiku,llm_coverage,150,0.63026062,0.6000931,0.65817432,Farther,both
+haiku,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,both
+haiku,llm_width,150,32.389438,31.207754,33.610059,Farther,both
+haiku,bayes_width,150,37.159484,34.872318,39.41915,Farther,both
+haiku,excess_mse,150,63.357406,35.709295,92.965344,Farther,both
+haiku,coverage_gap,150,-0.097041278,-0.1325713,-0.061897303,Farther,both
+haiku,llm_truth_gap,150,-3.0241065,-4.7141245,-1.4105634,Farther,both
+haiku,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,both
+haiku,llm_truth_abs_gap,150,14.782002,13.985584,15.65476,Farther,both
+haiku,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,both
+luna,signed_gap,150,-4.1216148,-5.2494481,-2.9500421,Farther,both
+luna,absolute_gap,150,6.9070105,6.2073037,7.6494932,Farther,both
+luna,bayes_mass,150,0.68788402,0.67105969,0.70597716,Farther,both
+luna,absolute_mass_gap,150,0.14601803,0.13377445,0.15860296,Farther,both
+luna,llm_mse,150,337.31842,308.31855,369.26733,Farther,both
+luna,bayes_mse,150,281.33354,252.91319,313.86992,Farther,both
+luna,llm_coverage,150,0.64094467,0.61497573,0.66517066,Farther,both
+luna,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,both
+luna,llm_width,150,33.099188,31.774828,34.414156,Farther,both
+luna,bayes_width,150,37.159484,34.872318,39.41915,Farther,both
+luna,excess_mse,150,55.984885,29.041915,81.967603,Farther,both
+luna,coverage_gap,150,-0.08635723,-0.11505119,-0.056239281,Farther,both
+luna,llm_truth_gap,150,-2.9288922,-4.6800806,-1.1950392,Farther,both
+luna,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,both
+luna,llm_truth_abs_gap,150,14.699949,14.013787,15.402909,Farther,both
+luna,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,both
+sonnet,signed_gap,150,-3.188849,-3.9791357,-2.404714,Farther,both
+sonnet,absolute_gap,150,5.3340874,4.8412733,5.8573265,Farther,both
+sonnet,bayes_mass,150,0.75340777,0.73533595,0.77178459,Farther,both
+sonnet,absolute_mass_gap,150,0.093903342,0.08373992,0.10436062,Farther,both
+sonnet,llm_mse,150,324.32375,296.86901,354.33024,Farther,both
+sonnet,bayes_mse,150,281.33354,252.91319,313.86992,Farther,both
+sonnet,llm_coverage,150,0.68400241,0.66017606,0.70607449,Farther,both
+sonnet,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,both
+sonnet,llm_width,150,35.069506,33.787752,36.323405,Farther,both
+sonnet,bayes_width,150,37.159484,34.872318,39.41915,Farther,both
+sonnet,excess_mse,150,42.990214,21.652552,61.549491,Farther,both
+sonnet,coverage_gap,150,-0.043299491,-0.068667397,-0.015303435,Farther,both
+sonnet,llm_truth_gap,150,-1.9961263,-3.5909084,-0.41909808,Farther,both
+sonnet,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,both
+sonnet,llm_truth_abs_gap,150,14.467825,13.820538,15.135013,Farther,both
+sonnet,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,both
+terra,signed_gap,150,-4.3656327,-5.089932,-3.7268359,Farther,both
+terra,absolute_gap,150,5.034933,4.4568797,5.6917822,Farther,both
+terra,bayes_mass,150,0.7579668,0.74252736,0.77386373,Farther,both
+terra,absolute_mass_gap,150,0.086149999,0.077537583,0.094911754,Farther,both
+terra,llm_mse,150,290.58329,266.05857,317.57049,Farther,both
+terra,bayes_mse,150,281.33354,252.91319,313.86992,Farther,both
+terra,llm_coverage,150,0.71340845,0.68515075,0.73986643,Farther,both
+terra,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,both
+terra,llm_width,150,36.471698,34.627794,38.287018,Farther,both
+terra,bayes_width,150,37.159484,34.872318,39.41915,Farther,both
+terra,excess_mse,150,9.2497547,-13.550938,28.725371,Farther,both
+terra,coverage_gap,150,-0.013893455,-0.040077685,0.014106474,Farther,both
+terra,llm_truth_gap,150,-3.1729101,-4.5409042,-1.8193246,Farther,both
+terra,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,both
+terra,llm_truth_abs_gap,150,13.550261,12.918029,14.193603,Farther,both
+terra,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,both
+All four,signed_gap,150,-3.9894065,-4.728515,-3.261643,Farther,1
+All four,absolute_gap,150,5.9016418,5.4006766,6.4392328,Farther,1
+All four,bayes_mass,150,0.7264225,0.71048468,0.74286283,Farther,1
+All four,absolute_mass_gap,150,0.11378862,0.10428783,0.12351106,Farther,1
+All four,llm_mse,150,326.18977,298.68209,356.78202,Farther,1
+All four,bayes_mse,150,281.33354,252.91319,313.86992,Farther,1
+All four,llm_coverage,150,0.66479249,0.64312333,0.68478049,Farther,1
+All four,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,1
+All four,llm_width,150,34.258139,32.927251,35.568272,Farther,1
+All four,bayes_width,150,37.159484,34.872318,39.41915,Farther,1
+All four,excess_mse,150,44.85623,22.560685,65.319749,Farther,1
+All four,coverage_gap,150,-0.06250941,-0.08663566,-0.036531981,Farther,1
+All four,llm_truth_gap,150,-2.7966839,-4.3116972,-1.3050023,Farther,1
+All four,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,1
+All four,llm_truth_abs_gap,150,14.436381,13.774255,15.119238,Farther,1
+All four,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,1
+haiku,signed_gap,150,-4.4829521,-5.2652658,-3.705104,Farther,1
+haiku,absolute_gap,150,6.2450486,5.6807483,6.8320435,Farther,1
+haiku,bayes_mass,150,0.7037078,0.68193554,0.72495315,Farther,1
+haiku,absolute_mass_gap,150,0.13159688,0.11723571,0.14742019,Farther,1
+haiku,llm_mse,150,347.09025,312.20593,385.2226,Farther,1
+haiku,bayes_mse,150,281.33354,252.91319,313.86992,Farther,1
+haiku,llm_coverage,150,0.62448457,0.5943768,0.65294912,Farther,1
+haiku,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,1
+haiku,llm_width,150,32.13594,30.969976,33.342566,Farther,1
+haiku,bayes_width,150,37.159484,34.872318,39.41915,Farther,1
+haiku,excess_mse,150,65.756708,38.381344,94.180045,Farther,1
+haiku,coverage_gap,150,-0.10281733,-0.13869791,-0.066587813,Farther,1
+haiku,llm_truth_gap,150,-3.2902295,-4.9328393,-1.7182845,Farther,1
+haiku,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,1
+haiku,llm_truth_abs_gap,150,14.846587,14.043699,15.713075,Farther,1
+haiku,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,1
+luna,signed_gap,150,-3.8760751,-5.0461576,-2.6739981,Farther,1
+luna,absolute_gap,150,6.8664153,6.1512341,7.6310012,Farther,1
+luna,bayes_mass,150,0.69403901,0.67338932,0.71480178,Farther,1
+luna,absolute_mass_gap,150,0.14357109,0.12946081,0.15846986,Farther,1
+luna,llm_mse,150,339.91544,310.5197,372.48426,Farther,1
+luna,bayes_mse,150,281.33354,252.91319,313.86992,Farther,1
+luna,llm_coverage,150,0.64346602,0.61616475,0.66963352,Farther,1
+luna,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,1
+luna,llm_width,150,33.571183,32.034946,35.084025,Farther,1
+luna,bayes_width,150,37.159484,34.872318,39.41915,Farther,1
+luna,excess_mse,150,58.581901,32.495992,83.755912,Farther,1
+luna,coverage_gap,150,-0.083835883,-0.11229816,-0.053153632,Farther,1
+luna,llm_truth_gap,150,-2.6833525,-4.4399521,-0.94622265,Farther,1
+luna,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,1
+luna,llm_truth_abs_gap,150,14.780196,14.100246,15.486712,Farther,1
+luna,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,1
+sonnet,signed_gap,150,-3.157595,-3.9728338,-2.3487398,Farther,1
+sonnet,absolute_gap,150,5.3743265,4.8694854,5.9128922,Farther,1
+sonnet,bayes_mass,150,0.75045914,0.7320256,0.769376,Farther,1
+sonnet,absolute_mass_gap,150,0.096015405,0.085044734,0.10707258,Farther,1
+sonnet,llm_mse,150,326.49314,298.68809,356.59283,Farther,1
+sonnet,bayes_mse,150,281.33354,252.91319,313.86992,Farther,1
+sonnet,llm_coverage,150,0.67735974,0.65304186,0.70047112,Farther,1
+sonnet,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,1
+sonnet,llm_width,150,34.871881,33.557631,36.182091,Farther,1
+sonnet,bayes_width,150,37.159484,34.872318,39.41915,Farther,1
+sonnet,excess_mse,150,45.159605,24.142775,63.584561,Farther,1
+sonnet,coverage_gap,150,-0.049942163,-0.075761735,-0.021427306,Farther,1
+sonnet,llm_truth_gap,150,-1.9648724,-3.5839371,-0.3669149,Farther,1
+sonnet,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,1
+sonnet,llm_truth_abs_gap,150,14.501399,13.845713,15.17238,Farther,1
+sonnet,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,1
+terra,signed_gap,150,-4.4410037,-5.1895818,-3.7645011,Farther,1
+terra,absolute_gap,150,5.1207766,4.5120244,5.7887197,Farther,1
+terra,bayes_mass,150,0.75748406,0.74279584,0.77273676,Farther,1
+terra,absolute_mass_gap,150,0.083971122,0.076038994,0.091993116,Farther,1
+terra,llm_mse,150,291.26025,266.45528,318.71589,Farther,1
+terra,bayes_mse,150,281.33354,252.91319,313.86992,Farther,1
+terra,llm_coverage,150,0.71385963,0.68670001,0.73939762,Farther,1
+terra,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,1
+terra,llm_width,150,36.453552,34.65939,38.220955,Farther,1
+terra,bayes_width,150,37.159484,34.872318,39.41915,Farther,1
+terra,excess_mse,150,9.9267067,-13.367252,29.912946,Farther,1
+terra,coverage_gap,150,-0.013442269,-0.037615538,0.013311473,Farther,1
+terra,llm_truth_gap,150,-3.2482811,-4.6120115,-1.9142042,Farther,1
+terra,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,1
+terra,llm_truth_abs_gap,150,13.617341,12.966508,14.289525,Farther,1
+terra,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,1
+All four,signed_gap,150,-3.9570563,-4.6867752,-3.235093,Farther,21
+All four,absolute_gap,150,5.7735858,5.2637879,6.3190291,Farther,21
+All four,bayes_mass,150,0.7281007,0.71302303,0.74387522,Farther,21
+All four,absolute_mass_gap,150,0.11313686,0.10414187,0.12214119,Farther,21
+All four,llm_mse,150,322.26844,294.42383,352.93622,Farther,21
+All four,bayes_mse,150,281.33354,252.91319,313.86992,Farther,21
+All four,llm_coverage,150,0.66951558,0.64690194,0.69006772,Farther,21
+All four,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,21
+All four,llm_width,150,34.256777,32.937007,35.550839,Farther,21
+All four,bayes_width,150,37.159484,34.872318,39.41915,Farther,21
+All four,excess_mse,150,40.9349,17.526693,62.975938,Farther,21
+All four,coverage_gap,150,-0.057786316,-0.083566326,-0.030726669,Farther,21
+All four,llm_truth_gap,150,-2.7643337,-4.3096313,-1.2502815,Farther,21
+All four,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,21
+All four,llm_truth_abs_gap,150,14.313637,13.65688,14.995388,Farther,21
+All four,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,21
+haiku,signed_gap,150,-3.9507061,-4.7961174,-3.1752504,Farther,21
+haiku,absolute_gap,150,5.9037996,5.3263728,6.5379547,Farther,21
+haiku,bayes_mass,150,0.71586784,0.69399447,0.73702542,Farther,21
+haiku,absolute_mass_gap,150,0.12396234,0.11059655,0.13899444,Farther,21
+haiku,llm_mse,150,342.29164,305.88117,383.16591,Farther,21
+haiku,bayes_mse,150,281.33354,252.91319,313.86992,Farther,21
+haiku,llm_coverage,150,0.63603667,0.60387711,0.66566843,Farther,21
+haiku,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,21
+haiku,llm_width,150,32.642937,31.352218,33.983132,Farther,21
+haiku,bayes_width,150,37.159484,34.872318,39.41915,Farther,21
+haiku,excess_mse,150,60.958103,32.219793,92.17692,Farther,21
+haiku,coverage_gap,150,-0.091265229,-0.12811521,-0.055445366,Farther,21
+haiku,llm_truth_gap,150,-2.7579835,-4.5004726,-1.0780233,Farther,21
+haiku,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,21
+haiku,llm_truth_abs_gap,150,14.717417,13.916731,15.600553,Farther,21
+haiku,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,21
+luna,signed_gap,150,-4.3671545,-5.4894081,-3.1981193,Farther,21
+luna,absolute_gap,150,6.9476057,6.2117627,7.7096787,Farther,21
+luna,bayes_mass,150,0.68172904,0.66558767,0.69910475,Farther,21
+luna,absolute_mass_gap,150,0.14846496,0.13552239,0.16144431,Farther,21
+luna,llm_mse,150,334.72141,304.57826,367.7512,Farther,21
+luna,bayes_mse,150,281.33354,252.91319,313.86992,Farther,21
+luna,llm_coverage,150,0.63842332,0.61007586,0.66420321,Farther,21
+luna,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,21
+luna,llm_width,150,32.627194,31.421545,33.823987,Farther,21
+luna,bayes_width,150,37.159484,34.872318,39.41915,Farther,21
+luna,excess_mse,150,53.38787,24.235374,82.031366,Farther,21
+luna,coverage_gap,150,-0.088878576,-0.12150775,-0.05648324,Farther,21
+luna,llm_truth_gap,150,-3.1744319,-4.9412517,-1.4096678,Farther,21
+luna,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,21
+luna,llm_truth_abs_gap,150,14.619701,13.903561,15.34728,Farther,21
+luna,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,21
+sonnet,signed_gap,150,-3.2201029,-3.9897739,-2.4444876,Farther,21
+sonnet,absolute_gap,150,5.2938483,4.8062707,5.8047355,Farther,21
+sonnet,bayes_mass,150,0.7563564,0.73835389,0.77467319,Farther,21
+sonnet,absolute_mass_gap,150,0.091791278,0.081895609,0.10201478,Farther,21
+sonnet,llm_mse,150,322.15436,294.8141,352.4314,Farther,21
+sonnet,bayes_mse,150,281.33354,252.91319,313.86992,Farther,21
+sonnet,llm_coverage,150,0.69064508,0.66591409,0.71298403,Farther,21
+sonnet,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,21
+sonnet,llm_width,150,35.267131,34.001754,36.495821,Farther,21
+sonnet,bayes_width,150,37.159484,34.872318,39.41915,Farther,21
+sonnet,excess_mse,150,40.820823,19.378926,59.935445,Farther,21
+sonnet,coverage_gap,150,-0.036656818,-0.06260071,-0.0074810898,Farther,21
+sonnet,llm_truth_gap,150,-2.0273803,-3.5955423,-0.47910959,Farther,21
+sonnet,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,21
+sonnet,llm_truth_abs_gap,150,14.43425,13.7811,15.101371,Farther,21
+sonnet,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,21
+terra,signed_gap,150,-4.2902617,-5.0376789,-3.6479332,Farther,21
+terra,absolute_gap,150,4.9490894,4.3750739,5.6202406,Farther,21
+terra,bayes_mass,150,0.75844953,0.74160949,0.7758188,Farther,21
+terra,absolute_mass_gap,150,0.088328876,0.078484942,0.098631485,Farther,21
+terra,llm_mse,150,289.90634,265.50141,316.42646,Farther,21
+terra,bayes_mse,150,281.33354,252.91319,313.86992,Farther,21
+terra,llm_coverage,150,0.71295726,0.68239168,0.74136008,Farther,21
+terra,bayes_coverage,150,0.7273019,0.68793259,0.7618264,Farther,21
+terra,llm_width,150,36.489845,34.571271,38.39593,Farther,21
+terra,bayes_width,150,37.159484,34.872318,39.41915,Farther,21
+terra,excess_mse,150,8.5728027,-14.184461,28.057918,Farther,21
+terra,coverage_gap,150,-0.01434464,-0.043409325,0.015633086,Farther,21
+terra,llm_truth_gap,150,-3.097539,-4.4885017,-1.7025343,Farther,21
+terra,bayes_truth_gap,150,1.1927226,-0.31317894,2.7046422,Farther,21
+terra,llm_truth_abs_gap,150,13.483181,12.869193,14.11321,Farther,21
+terra,bayes_truth_abs_gap,150,13.353902,12.648477,14.101046,Farther,21

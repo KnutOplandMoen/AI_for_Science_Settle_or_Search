@@ -1,0 +1,68 @@
+# Model configurations: how each model is asked.
+#
+# One table per configuration name; an arm in plan.toml refers to a configuration by name.
+# The four configurations below are the ones every experiment of the paper used. All four
+# reach the model through the vendor's own command-line program, logged in to a subscription
+# (pipeline/cli.py): Claude Code for the Claude models, Codex for the GPT models. No API key is
+# involved; the calls are not billed and every call logs a cost of 0.
+#
+# The request settings here feed the settings hash that every run folder records
+# (`run.settings_hash`). Changing a value makes a run with other settings, whose pilot no longer
+# covers the published one.
+#
+#   backend       "claude-cli" (Claude Code) or "codex-cli" (Codex)
+#   slug          the vendor's model id, passed to the program as --model / -m
+#   provider      "anthropic" or "openai"
+#   reasoning     the reasoning effort. Claude Code cannot switch reasoning off; "low" is its
+#                 least setting, and the reasoning tokens of every call are logged. Codex takes
+#                 "none", and a reply that reports reasoning tokens is then void
+#   max_tokens    the output limit, reasoning included (Claude Code); Codex takes no limit and
+#                 the value is only recorded
+#   cache         always "none": the program decides about prompt caching; cached tokens are
+#                 logged
+#   cache_key     always false for these backends
+#   sampling      nothing can be set through the programs; temperature is recorded as
+#                 "not-settable"
+#
+# `python -m pipeline.cli context <name>` prints the text the program adds around the prompt
+# for a configuration; it calls no model.
+
+["sonnet-5.5-sub-low"]
+backend = "claude-cli"
+slug = "claude-sonnet-5-5"
+provider = "anthropic"
+reasoning = "low"
+max_tokens = 8000
+cache = "none"
+cache_key = false
+sampling = { temperature = "not-settable" }
+
+["haiku-5.5-sub-low"]
+backend = "claude-cli"
+slug = "claude-haiku-5-5"
+provider = "anthropic"
+reasoning = "low"
+max_tokens = 8000
+cache = "none"
+cache_key = false
+sampling = { temperature = "not-settable" }
+
+["luna-sub"]
+backend = "codex-cli"
+slug = "gpt-6-luna"
+provider = "openai"
+reasoning = "none"
+max_tokens = 300
+cache = "none"
+cache_key = false
+sampling = { temperature = "not-settable" }
+
+["terra-sub"]
+backend = "codex-cli"
+slug = "gpt-6.1-terra"
+provider = "openai"
+reasoning = "none"
+max_tokens = 300
+cache = "none"
+cache_key = false
+sampling = { temperature = "not-settable" }

@@ -1,0 +1,32 @@
+{
+  "finished": true,
+  "rows": {
+    "trials.csv": 248
+  },
+  "units": 1,
+  "rounds": 8,
+  "rounds_ended_early": 0,
+  "choices": 240,
+  "calls": 240,
+  "void_calls": 0,
+  "cost": 0.0,
+  "invalid_share": 0.0,
+  "strict_share": 1.0,
+  "replies_by_reason": {
+    "ok": 240
+  },
+  "cache_hit_share": 0.9875,
+  "mean_prompt_tokens": 4768.1,
+  "mean_output_tokens": 12.0,
+  "reasoning_tokens": 0,
+  "providers": {
+    "openai": 240
+  },
+  "models": {
+    "gpt-6-luna": 240
+  },
+  "finish_reasons": {
+    "stop": 240
+  },
+  "transient_failures_retried": 0
+}

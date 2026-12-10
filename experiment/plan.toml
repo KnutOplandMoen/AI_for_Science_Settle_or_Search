@@ -1,0 +1,682 @@
+# Arms: every set of model calls of the paper's experiments.
+#
+# One table per arm, `[arm.<name>]`. `python -m pipeline.pilot --arm <name>` and
+# `python -m pipeline.run --arm <name>` read the arm from this file; nothing about a run is
+# given on the command line. A field that does not belong to the arm's kind is refused.
+# Arm names are <experiment>-<model>; the models are the four configurations of models.toml.
+#
+# The fields of every arm below are those the published run folders were played with (each
+# run folder also keeps its arm in its own `config.json`). Changing a field gives a different
+# experiment: the settings hash or the units of the arm change, and the old pilot no longer
+# covers it.
+#
+# Fields of every arm
+#   kind        "play"    the model plays rounds of the task as a participant
+#               "replay"  the decision question asked again in given states (boards)
+#               "probe"   forecasts for tiles of given states
+#   model       a configuration name from models.toml
+#   task        a task preset of pipeline/task.py: "wu2018" (the study's grids, 11x11),
+#               "wu2018-new" (newly drawn grids of the same two kinds) or "peak" (grids with
+#               a single peak)
+#   prompt      prompt version, a file pipeline/prompts/<prompt>.txt: "standard", or "board"
+#               (the round is also drawn as a board)
+#   structure   "structured" (landscapes as drawn) or "shuffled" (rewards shuffled over tiles)
+#   cells       list of "<class>/<goal>", e.g. ["rough/accumulation", "smooth/accumulation"]
+#   budget      dollars the arm may spend. Calls through the subscription programs cost 0, so
+#               every arm has a token $0.01; such a run instead pauses at the usage caps of
+#               pipeline/cli.py and is resumed
+#   workers     units played in parallel (optional, default 8, at most 32); throughput only
+#   pilot_counts   true: the pilot unit is data and the main run does not play it again
+#
+# kind = "play"
+#   reply              reply instruction: "answer-only"
+#   first_participant  first participant number; participants take the numbers
+#   participants       first_participant .. first_participant + participants - 1
+#   rounds             "generated" (default): rounds drawn from the participant number.
+#                      "human": the recorded rounds of the human participants of Wu et al.
+#                      (2018) with these numbers (1..80), each with the class and goal that
+#                      participant had; those whose class and goal are not among `cells` are
+#                      left out. Landscapes, order, start tiles and horizons are the
+#                      participant's; the payoff noise is new; there are no example grids.
+#   memory             "none" (default): every grid is the participant's first. "own": from the
+#                      second grid on, every call also carries the record of the participant's
+#                      earlier grids (every click in order with its points). "play:<arm>": the
+#                      record shows rounds of the finished play arm <arm> (same configuration,
+#                      another task with a grid of the same shape) in place of the own ones.
+#
+# kind = "replay" and kind = "probe"
+#   reply          replay: as for play
+#   states         "human": states taken from the recorded rounds of the human participants
+#                  who had the cell's class and goal, with the payoffs they saw
+#   n_states       states per cell
+#   cut            clicks of every state taken from the human round (19: the free start tile
+#                  and 19 clicks)
+#   mode           "horizon": every state is asked under two statements of the round's length,
+#                  the task's shortest (20 clicks, so 1 left) and its longest (40, so 21 left)
+#   repeat         replay: asks per state and statement
+#   asks           probe: calls per state and statement (the same tiles, in a new order)
+#   tiles_per_bin  probe: unrevealed tiles judged per bin of distance to the nearest revealed
+#                  tile (bins 1, 2, 3, 4-5, 6+); two revealed tiles are added as an attention
+#                  check
+#
+# pipeline/plan.py lists further options that the loader accepts and the paper does not use.
+#
+# Participant k of a class meets the same rounds in every arm. Two play arms of the same
+# configuration that share a cell and a participant are reported when the plan is loaded;
+# here that is intended (the paired comparisons of the paper).
+
+# ========================================================================================
+# Matched rounds, reward accumulation
+# Each model plays the eight rounds of every human participant numbered 1..40 in Wu et al.
+# (2018) whose goal was reward accumulation (20 people: 10 on rough, 10 on smooth grids),
+# with the same grids, starting tiles and click budgets; the payoff noise is drawn anew.
+# ========================================================================================
+
+[arm.paper-sonnet]
+kind = "play"
+model = "sonnet-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.paper-haiku]
+kind = "play"
+model = "haiku-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.paper-luna]
+kind = "play"
+model = "luna-sub"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 6
+
+[arm.paper-terra]
+kind = "play"
+model = "terra-sub"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 6
+
+# ========================================================================================
+# Matched rounds, maximization
+# As above for the 20 participants numbered 1..40 whose goal was maximization (the score
+# is the highest payoff revealed).
+# ========================================================================================
+
+[arm.maxgoal-sonnet]
+kind = "play"
+model = "sonnet-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/maximization", "smooth/maximization"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.maxgoal-haiku]
+kind = "play"
+model = "haiku-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/maximization", "smooth/maximization"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.maxgoal-luna]
+kind = "play"
+model = "luna-sub"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/maximization", "smooth/maximization"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+[arm.maxgoal-terra]
+kind = "play"
+model = "terra-sub"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/maximization", "smooth/maximization"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+# ========================================================================================
+# New grids
+# Newly drawn grids of the same two kinds (task wu2018-new), participants 0..9 per kind,
+# reward accumulation, no example grids.
+# ========================================================================================
+
+[arm.new-sonnet]
+kind = "play"
+model = "sonnet-5.5-sub-low"
+task = "wu2018-new"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+first_participant = 0
+participants = 10
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.new-haiku]
+kind = "play"
+model = "haiku-5.5-sub-low"
+task = "wu2018-new"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+first_participant = 0
+participants = 10
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.new-luna]
+kind = "play"
+model = "luna-sub"
+task = "wu2018-new"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+first_participant = 0
+participants = 10
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+[arm.new-terra]
+kind = "play"
+model = "terra-sub"
+task = "wu2018-new"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+first_participant = 0
+participants = 10
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+# ========================================================================================
+# Shuffled grids
+# The new grids again, with the rewards shuffled over the tiles: same prompt, but
+# neighbouring tiles carry no information.
+# ========================================================================================
+
+[arm.shuffled-sonnet]
+kind = "play"
+model = "sonnet-5.5-sub-low"
+task = "wu2018-new"
+prompt = "standard"
+reply = "answer-only"
+structure = "shuffled"
+cells = ["rough/accumulation", "smooth/accumulation"]
+first_participant = 0
+participants = 10
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.shuffled-haiku]
+kind = "play"
+model = "haiku-5.5-sub-low"
+task = "wu2018-new"
+prompt = "standard"
+reply = "answer-only"
+structure = "shuffled"
+cells = ["rough/accumulation", "smooth/accumulation"]
+first_participant = 0
+participants = 10
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.shuffled-luna]
+kind = "play"
+model = "luna-sub"
+task = "wu2018-new"
+prompt = "standard"
+reply = "answer-only"
+structure = "shuffled"
+cells = ["rough/accumulation", "smooth/accumulation"]
+first_participant = 0
+participants = 10
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+[arm.shuffled-terra]
+kind = "play"
+model = "terra-sub"
+task = "wu2018-new"
+prompt = "standard"
+reply = "answer-only"
+structure = "shuffled"
+cells = ["rough/accumulation", "smooth/accumulation"]
+first_participant = 0
+participants = 10
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+# ========================================================================================
+# Drawn board
+# The matched reward-accumulation rounds with the board also drawn as a grid in the prompt
+# (prompt version "board").
+# ========================================================================================
+
+[arm.board-sonnet]
+kind = "play"
+model = "sonnet-5.5-sub-low"
+task = "wu2018"
+prompt = "board"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.board-haiku]
+kind = "play"
+model = "haiku-5.5-sub-low"
+task = "wu2018"
+prompt = "board"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.board-luna]
+kind = "play"
+model = "luna-sub"
+task = "wu2018"
+prompt = "board"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+[arm.board-terra]
+kind = "play"
+model = "terra-sub"
+task = "wu2018"
+prompt = "board"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+# ========================================================================================
+# Earlier rounds in prompt
+# The matched reward-accumulation rounds with the model's own choices and payoffs of all
+# earlier rounds in every prompt (memory = "own"). Sonnet plays participants 1..20
+# only (12 people).
+# ========================================================================================
+
+[arm.memory-sonnet]
+kind = "play"
+model = "sonnet-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 20
+memory = "own"
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.memory-haiku]
+kind = "play"
+model = "haiku-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+memory = "own"
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.memory-luna]
+kind = "play"
+model = "luna-sub"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+memory = "own"
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+[arm.memory-terra]
+kind = "play"
+model = "terra-sub"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+memory = "own"
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+# ========================================================================================
+# Single-peak play (source of the single-peak record)
+# Haiku and Luna play grids with a single peak (task peak, participants 100..104). The paper
+# does not analyse these rounds; they are the record shown by the next two arms, so they must
+# be played, pilot and main run, before those arms start.
+# ========================================================================================
+
+[arm.peak-haiku]
+kind = "play"
+model = "haiku-5.5-sub-low"
+task = "peak"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["peak/accumulation"]
+first_participant = 100
+participants = 5
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.peak-luna]
+kind = "play"
+model = "luna-sub"
+task = "peak"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["peak/accumulation"]
+first_participant = 100
+participants = 5
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+# ========================================================================================
+# Single-peak record
+# As "Earlier rounds in prompt", but the record of earlier rounds comes from the model's own
+# single-peak play above, with the same number of rounds and clicks (memory = "play:<arm>").
+# ========================================================================================
+
+[arm.unrelated-haiku]
+kind = "play"
+model = "haiku-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+memory = "play:peak-haiku"
+budget = 0.01
+pilot_counts = true
+workers = 8
+
+[arm.unrelated-luna]
+kind = "play"
+model = "luna-sub"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+rounds = "human"
+first_participant = 1
+participants = 40
+memory = "play:peak-luna"
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+# ========================================================================================
+# One or 21 clicks left: choices
+# Boards of human reward-accumulation rounds after 19 clicks (75 per kind of grid). The
+# model is told the round has 20 clicks (one left) or 40 (21 left) and asked for its next
+# click, four times at each deadline.
+# ========================================================================================
+
+[arm.clicksleft-sonnet]
+kind = "replay"
+model = "sonnet-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+states = "human"
+n_states = 75
+mode = "horizon"
+repeat = 4
+cut = 19
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.clicksleft-haiku]
+kind = "replay"
+model = "haiku-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+states = "human"
+n_states = 75
+mode = "horizon"
+repeat = 4
+cut = 19
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.clicksleft-luna]
+kind = "replay"
+model = "luna-sub"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+states = "human"
+n_states = 75
+mode = "horizon"
+repeat = 4
+cut = 19
+budget = 0.01
+pilot_counts = true
+workers = 6
+
+[arm.clicksleft-terra]
+kind = "replay"
+model = "terra-sub"
+task = "wu2018"
+prompt = "standard"
+reply = "answer-only"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+states = "human"
+n_states = 75
+mode = "horizon"
+repeat = 4
+cut = 19
+budget = 0.01
+pilot_counts = true
+workers = 6
+
+# ========================================================================================
+# One or 21 clicks left: forecasts
+# The same boards and deadlines; the model gives a forecast and an 80% range for selected
+# tiles, twice at each deadline, in calls separate from the choice calls.
+# ========================================================================================
+
+[arm.clicksleft-beliefs-sonnet]
+kind = "probe"
+model = "sonnet-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+states = "human"
+n_states = 75
+mode = "horizon"
+cut = 19
+asks = 2
+tiles_per_bin = 2
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.clicksleft-beliefs-haiku]
+kind = "probe"
+model = "haiku-5.5-sub-low"
+task = "wu2018"
+prompt = "standard"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+states = "human"
+n_states = 75
+mode = "horizon"
+cut = 19
+asks = 2
+tiles_per_bin = 2
+budget = 0.01
+pilot_counts = true
+workers = 4
+
+[arm.clicksleft-beliefs-luna]
+kind = "probe"
+model = "luna-sub"
+task = "wu2018"
+prompt = "standard"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+states = "human"
+n_states = 75
+mode = "horizon"
+cut = 19
+asks = 2
+tiles_per_bin = 2
+budget = 0.01
+pilot_counts = true
+workers = 10
+
+[arm.clicksleft-beliefs-terra]
+kind = "probe"
+model = "terra-sub"
+task = "wu2018"
+prompt = "standard"
+structure = "structured"
+cells = ["rough/accumulation", "smooth/accumulation"]
+states = "human"
+n_states = 75
+mode = "horizon"
+cut = 19
+asks = 2
+tiles_per_bin = 2
+budget = 0.01
+pilot_counts = true
+workers = 10

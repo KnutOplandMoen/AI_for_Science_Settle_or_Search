@@ -1,0 +1,288 @@
+{
+ "standard_states": {
+  "wu2018/rough/0": {
+   "source": "standard",
+   "key": "standard/rough/0",
+   "env_class": "rough",
+   "participant": 0,
+   "round": 0,
+   "rounds": "generated",
+   "tiles": [
+    47,
+    106,
+    46,
+    74
+   ]
+  },
+  "wu2018/rough/1": {
+   "source": "standard",
+   "key": "standard/rough/1",
+   "env_class": "rough",
+   "participant": 0,
+   "round": 1,
+   "rounds": "generated",
+   "tiles": [
+    49,
+    69,
+    111,
+    113,
+    47,
+    26,
+    59,
+    46,
+    48
+   ]
+  },
+  "wu2018/rough/2": {
+   "source": "standard",
+   "key": "standard/rough/2",
+   "env_class": "rough",
+   "participant": 0,
+   "round": 2,
+   "rounds": "generated",
+   "tiles": [
+    15,
+    89,
+    106,
+    56,
+    35,
+    81,
+    14,
+    83,
+    25,
+    13,
+    11,
+    24,
+    115,
+    3
+   ]
+  },
+  "wu2018/rough/30": {
+   "source": "standard",
+   "key": "standard/rough/30",
+   "env_class": "rough",
+   "participant": 1,
+   "round": 6,
+   "rounds": "generated",
+   "tiles": [
+    65,
+    64,
+    93,
+    4
+   ]
+  },
+  "wu2018/smooth/0": {
+   "source": "standard",
+   "key": "standard/smooth/0",
+   "env_class": "smooth",
+   "participant": 0,
+   "round": 0,
+   "rounds": "generated",
+   "tiles": [
+    117,
+    104,
+    93,
+    65
+   ]
+  },
+  "wu2018/smooth/1": {
+   "source": "standard",
+   "key": "standard/smooth/1",
+   "env_class": "smooth",
+   "participant": 0,
+   "round": 1,
+   "rounds": "generated",
+   "tiles": [
+    101,
+    60,
+    117,
+    59,
+    81,
+    52,
+    64,
+    48,
+    70
+   ]
+  },
+  "wu2018/smooth/2": {
+   "source": "standard",
+   "key": "standard/smooth/2",
+   "env_class": "smooth",
+   "participant": 0,
+   "round": 2,
+   "rounds": "generated",
+   "tiles": [
+    26,
+    2,
+    107,
+    87,
+    4,
+    3,
+    36,
+    14,
+    82,
+    10,
+    120,
+    13,
+    99,
+    15
+   ]
+  },
+  "wu2018/smooth/30": {
+   "source": "standard",
+   "key": "standard/smooth/30",
+   "env_class": "smooth",
+   "participant": 1,
+   "round": 6,
+   "rounds": "generated",
+   "tiles": [
+    34,
+    33,
+    91,
+    99
+   ]
+  },
+  "small-3d/rough/0": {
+   "source": "standard",
+   "key": "standard/rough/0",
+   "env_class": "rough",
+   "participant": 0,
+   "round": 0,
+   "rounds": "generated",
+   "tiles": [
+    32,
+    16,
+    63,
+    53
+   ]
+  },
+  "small-3d/rough/1": {
+   "source": "standard",
+   "key": "standard/rough/1",
+   "env_class": "rough",
+   "participant": 0,
+   "round": 1,
+   "rounds": "generated",
+   "tiles": [
+    58,
+    50,
+    47,
+    8,
+    49,
+    48,
+    6,
+    51,
+    34
+   ]
+  },
+  "small-3d/rough/2": {
+   "source": "standard",
+   "key": "standard/rough/2",
+   "env_class": "rough",
+   "participant": 0,
+   "round": 2,
+   "rounds": "generated",
+   "tiles": [
+    29,
+    43,
+    16,
+    28,
+    22,
+    2,
+    52,
+    14,
+    13,
+    24,
+    62,
+    45,
+    12,
+    54
+   ]
+  },
+  "small-3d/rough/30": {
+   "source": "standard",
+   "key": "standard/rough/30",
+   "env_class": "rough",
+   "participant": 1,
+   "round": 6,
+   "rounds": "generated",
+   "tiles": [
+    23,
+    16,
+    32,
+    10
+   ]
+  },
+  "small-3d/smooth/0": {
+   "source": "standard",
+   "key": "standard/smooth/0",
+   "env_class": "smooth",
+   "participant": 0,
+   "round": 0,
+   "rounds": "generated",
+   "tiles": [
+    4,
+    50,
+    31,
+    5
+   ]
+  },
+  "small-3d/smooth/1": {
+   "source": "standard",
+   "key": "standard/smooth/1",
+   "env_class": "smooth",
+   "participant": 0,
+   "round": 1,
+   "rounds": "generated",
+   "tiles": [
+    33,
+    12,
+    35,
+    22,
+    8,
+    45,
+    25,
+    9,
+    10
+   ]
+  },
+  "small-3d/smooth/2": {
+   "source": "standard",
+   "key": "standard/smooth/2",
+   "env_class": "smooth",
+   "participant": 0,
+   "round": 2,
+   "rounds": "generated",
+   "tiles": [
+    46,
+    31,
+    51,
+    3,
+    62,
+    60,
+    49,
+    1,
+    30,
+    9,
+    45,
+    16,
+    6,
+    61
+   ]
+  },
+  "small-3d/smooth/30": {
+   "source": "standard",
+   "key": "standard/smooth/30",
+   "env_class": "smooth",
+   "participant": 1,
+   "round": 6,
+   "rounds": "generated",
+   "tiles": [
+    12,
+    57,
+    58,
+    16
+   ]
+  }
+ }
+}

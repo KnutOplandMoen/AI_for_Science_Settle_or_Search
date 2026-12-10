@@ -1,0 +1,33 @@
+Instructions:
+
+Please read the following instructions very carefully:
+
+In the following study, you will be presented with a series of {n_rounds} different grids to explore. By clicking on tiles in the grid, you reveal points that are associated to the location on the grid. On each grid, you will have {clicks_text} clicks, with the number of remaining clicks displayed below the tiles revealed so far. When you run out of clicks, you will start a new trial on the next unexplored grid.
+
+{grid_text}
+
+Each grid starts with a single tile revealed. You click a tile by writing its coordinates, and the tile will display a number corresponding to the number of points you gain. Previously revealed tiles can also be reselected and there may be small changes in the point value.
+
+{goal_task}
+
+{structure_hint}
+
+All payoffs are greater than zero, with the maximum payoff differing between grids.
+
+{examples}
+=====
+This is grid {round_number} of {n_rounds}. On this grid, you are allowed {horizon} clicks.
+
+The grid as it looks now. A tile that is not revealed yet is shown as a dot; a revealed tile shows the points of its most recent click.
+{board}
+
+Tiles revealed on this grid so far, in order. A tile that was clicked again is listed again.
+{history}
+
+{goal_header}
+{goal_status}
+Number of grids left: {grids_left}
+Number of clicks left: {clicks_left}
+{goal_reward}
+
+{question}

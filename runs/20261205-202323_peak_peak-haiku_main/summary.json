@@ -1,0 +1,33 @@
+{
+  "finished": true,
+  "rows": {
+    "trials.csv": 992
+  },
+  "units": 4,
+  "rounds": 32,
+  "rounds_ended_early": 0,
+  "choices": 960,
+  "calls": 960,
+  "void_calls": 0,
+  "cost": 0.0,
+  "notional_cost": 0.452344,
+  "invalid_share": 0.0,
+  "strict_share": 0.999,
+  "replies_by_reason": {
+    "ok": 960
+  },
+  "cache_hit_share": 0.0,
+  "mean_prompt_tokens": 1543.2,
+  "mean_output_tokens": 325.5,
+  "reasoning_tokens": 299001,
+  "providers": {
+    "anthropic": 960
+  },
+  "models": {
+    "claude-haiku-5-5": 960
+  },
+  "finish_reasons": {
+    "stop": 960
+  },
+  "transient_failures_retried": 0
+}

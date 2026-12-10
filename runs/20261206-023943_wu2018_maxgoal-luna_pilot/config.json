@@ -1,0 +1,203 @@
+{
+  "run_id": "20261206-023943_wu2018_maxgoal-luna_pilot",
+  "kind": "pilot",
+  "started": "2026-12-06T02:39:43+00:00",
+  "arm": {
+    "name": "maxgoal-luna",
+    "kind": "play",
+    "model": "luna-sub",
+    "task": "wu2018",
+    "prompt": "standard",
+    "reply": "answer-only",
+    "think_words": 100,
+    "structure": "structured",
+    "cells": [
+      [
+        "rough",
+        "maximization"
+      ],
+      [
+        "smooth",
+        "maximization"
+      ]
+    ],
+    "first_participant": 1,
+    "participants": 40,
+    "budget": 0.01,
+    "pilot_counts": true,
+    "workers": 10,
+    "rounds": "human",
+    "memory": "none",
+    "states": "",
+    "n_states": 0,
+    "asks": 0,
+    "tiles_per_bin": 0,
+    "mode": "",
+    "repeat": 0,
+    "cut": 0
+  },
+  "configuration": {
+    "name": "luna-sub",
+    "slug": "gpt-6-luna",
+    "provider": "openai",
+    "reasoning": "none",
+    "reasoning_off": "effort-none",
+    "max_tokens": 300,
+    "cache": "none",
+    "cache_key": false,
+    "sampling": {},
+    "sampling_status": {
+      "temperature": "not-settable"
+    },
+    "backend": "codex-cli"
+  },
+  "catalogue": {
+    "slug": "gpt-6-luna",
+    "provider": "openai",
+    "backend": "codex-cli",
+    "program": "codex",
+    "program_version": "codex-cli 0.174.0-alpha.17",
+    "arguments": [
+      "exec",
+      "--ephemeral",
+      "--ignore-user-config",
+      "--ignore-rules",
+      "--skip-git-repo-check",
+      "--strict-config",
+      "-s",
+      "read-only",
+      "-m",
+      "gpt-6-luna",
+      "-c",
+      "model_instructions_file=\"<instructions file>\"",
+      "-c",
+      "model_reasoning_effort=\"none\"",
+      "-c",
+      "include_environment_context=false",
+      "-c",
+      "include_permissions_instructions=false",
+      "-c",
+      "include_apps_instructions=false",
+      "-c",
+      "include_collaboration_mode_instructions=false",
+      "-c",
+      "skills.bundled.enabled=false",
+      "-c",
+      "skills.include_instructions=false",
+      "-c",
+      "features.multi_agent_v2.usage_hint_enabled=false",
+      "-c",
+      "features.multi_agent_v2.root_agent_usage_hint_text=\"\"",
+      "-c",
+      "features.multi_agent_v2.multi_agent_mode_hint_text=\"\"",
+      "-c",
+      "web_search=\"disabled\"",
+      "--disable",
+      "apps",
+      "--disable",
+      "plugins",
+      "--disable",
+      "shell_tool",
+      "--disable",
+      "skill_search",
+      "--disable",
+      "tool_suggest",
+      "--disable",
+      "image_generation",
+      "--disable",
+      "view_image",
+      "--disable",
+      "goals",
+      "--disable",
+      "sleep_tool",
+      "--disable",
+      "unified_exec",
+      "--disable",
+      "browser_use",
+      "--disable",
+      "computer_use",
+      "--disable",
+      "hooks",
+      "--disable",
+      "code_mode_host",
+      "--disable",
+      "multi_agent",
+      "--disable",
+      "collaboration_modes",
+      "--json",
+      "-"
+    ],
+    "environment": {},
+    "hidden_variables": [
+      "CLAUDE",
+      "ANTHROPIC",
+      "CODEX",
+      "OPENAI",
+      "VSCODE",
+      "ELECTRON",
+      "MCP_"
+    ],
+    "supported_parameters": [
+      "reasoning"
+    ],
+    "pricing": {
+      "prompt": 0.0,
+      "completion": 0.0
+    },
+    "billing": "subscription: calls are not billed; the cost of a call is logged as 0"
+  },
+  "agent": "llm:luna-sub",
+  "task": {
+    "name": "wu2018",
+    "shape": [
+      11,
+      11
+    ],
+    "classes": {
+      "rough": 1.0,
+      "smooth": 2.0
+    },
+    "rounds": 8,
+    "horizons": [
+      20,
+      40
+    ],
+    "reward_max": 100,
+    "scale_range": [
+      60,
+      80
+    ],
+    "pool_size": 20,
+    "n_examples": 4,
+    "goals": [
+      "accumulation",
+      "maximization"
+    ]
+  },
+  "structure": "structured",
+  "units": [
+    [
+      "rough",
+      "maximization",
+      5
+    ]
+  ],
+  "prompt": {
+    "version": "standard",
+    "sha256": "3709d7c95403a747aa7704177dd7bd5d144bf4d14505852a460c093c2fd494d3",
+    "reply": "answer-only",
+    "think_words": 100
+  },
+  "max_attempts": 3,
+  "budget_cap": 0.001,
+  "pilot": null,
+  "settings_hash": "17ed1e58c078fe85de2c9a764785fc9ca1a12a728bda7dacfe63e65d6a07861c",
+  "plan_hash": "38e232f431f0a3e85292110da633086b9f6cf0ffb83214e28d64d9cf8a5e5d7c",
+  "git_commit": "b6870b3a",
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.4.2",
+    "pandas": "3.0.2",
+    "httpx": "0.28.1"
+  }
+}

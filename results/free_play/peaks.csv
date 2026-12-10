@@ -1,0 +1,11 @@
+goal,player,rounds,global_hits,local_only,settled_local
+accumulation,haiku,160,72,87,2
+accumulation,luna,160,60,91,13
+accumulation,people,160,81,73,14
+accumulation,sonnet,160,50,103,85
+accumulation,terra,160,48,112,96
+maximization,haiku,160,77,81,0
+maximization,luna,160,57,99,12
+maximization,people,160,72,79,8
+maximization,sonnet,160,72,88,11
+maximization,terra,160,94,66,1

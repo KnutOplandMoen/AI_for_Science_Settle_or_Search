@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "arm": "unrelated-luna",
+  "run_id": "20261206-003107_wu2018_unrelated-luna_pilot",
+  "unit": "rough_accumulation_p001",
+  "counts_as_data": true,
+  "settings_hash": "bada367d64311f7fdbc15e511b7a7f4d2cd479aa9ce73ff340b3d10ad20dc510",
+  "plan_hash": "9421fe828485a0001b3c9b32b7a4bac78ba1f75ad4cb244194dae9749dd45249",
+  "time": "2026-12-06T00:45:00+00:00",
+  "estimate": {
+    "calls": 4800,
+    "calls_per_unit": 240,
+    "prefix_tokens": 631,
+    "state_tokens": 1797.7,
+    "output_tokens": 12,
+    "cost_per_call": 0.0,
+    "cost_per_unit": 0.0,
+    "cost": 0.0
+  },
+  "projection": {
+    "calls": 240,
+    "cost": 0.0,
+    "cost_per_call": 0.0,
+    "remaining_calls": 4560,
+    "arm_spent": 0.0,
+    "arm_projected": 0.0,
+    "arm_budget": 0.01
+  },
+  "checks": {
+    "served": {
+      "ok": true,
+      "detail": "240 of 240 calls by openai as gpt-6-luna"
+    },
+    "reasoning": {
+      "ok": true,
+      "detail": "0 of 240 calls with reasoning tokens; reasoning is none"
+    },
+    "states": {
+      "ok": true,
+      "detail": "240 distinct states in 240 decisions"
+    },
+    "cost": {
+      "ok": true,
+      "detail": "$0.000000 per call; estimated $0.000000"
+    },
+    "budget": {
+      "ok": true,
+      "detail": "projected $0.00 of $0.01"
+    }
+  }
+}

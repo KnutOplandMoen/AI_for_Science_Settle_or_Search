@@ -1,0 +1,249 @@
+{
+  "run_id": "20261206-093045_wu2018_maxgoal-sonnet_main",
+  "kind": "play",
+  "started": "2026-12-06T09:30:45+00:00",
+  "arm": {
+    "name": "maxgoal-sonnet",
+    "kind": "play",
+    "model": "sonnet-5.5-sub-low",
+    "task": "wu2018",
+    "prompt": "standard",
+    "reply": "answer-only",
+    "think_words": 100,
+    "structure": "structured",
+    "cells": [
+      [
+        "rough",
+        "maximization"
+      ],
+      [
+        "smooth",
+        "maximization"
+      ]
+    ],
+    "first_participant": 1,
+    "participants": 40,
+    "budget": 0.01,
+    "pilot_counts": true,
+    "workers": 4,
+    "rounds": "human",
+    "memory": "none",
+    "states": "",
+    "n_states": 0,
+    "asks": 0,
+    "tiles_per_bin": 0,
+    "mode": "",
+    "repeat": 0,
+    "cut": 0
+  },
+  "configuration": {
+    "name": "sonnet-5.5-sub-low",
+    "slug": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "reasoning": "low",
+    "reasoning_off": "effort-none",
+    "max_tokens": 8000,
+    "cache": "none",
+    "cache_key": false,
+    "sampling": {},
+    "sampling_status": {
+      "temperature": "not-settable"
+    },
+    "backend": "claude-cli"
+  },
+  "catalogue": {
+    "slug": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "backend": "claude-cli",
+    "program": "claude",
+    "program_version": "2.1.322 (Claude Code)",
+    "arguments": [
+      "-p",
+      "--system-prompt",
+      "",
+      "--tools",
+      "",
+      "--output-format",
+      "stream-json",
+      "--verbose",
+      "--no-session-persistence",
+      "--strict-mcp-config",
+      "--disable-slash-commands",
+      "--setting-sources",
+      "",
+      "--model",
+      "claude-sonnet-5-5",
+      "--effort",
+      "low"
+    ],
+    "environment": {
+      "CLAUDE_CODE_MAX_OUTPUT_TOKENS": "8000"
+    },
+    "hidden_variables": [
+      "CLAUDE",
+      "ANTHROPIC",
+      "CODEX",
+      "OPENAI",
+      "VSCODE",
+      "ELECTRON",
+      "MCP_"
+    ],
+    "supported_parameters": [
+      "reasoning",
+      "max_tokens"
+    ],
+    "pricing": {
+      "prompt": 0.0,
+      "completion": 0.0
+    },
+    "billing": "subscription: calls are not billed; the cost of a call is logged as 0"
+  },
+  "agent": "llm:sonnet-5.5-sub-low",
+  "task": {
+    "name": "wu2018",
+    "shape": [
+      11,
+      11
+    ],
+    "classes": {
+      "rough": 1.0,
+      "smooth": 2.0
+    },
+    "rounds": 8,
+    "horizons": [
+      20,
+      40
+    ],
+    "reward_max": 100,
+    "scale_range": [
+      60,
+      80
+    ],
+    "pool_size": 20,
+    "n_examples": 4,
+    "goals": [
+      "accumulation",
+      "maximization"
+    ]
+  },
+  "structure": "structured",
+  "units": [
+    [
+      "rough",
+      "maximization",
+      6
+    ],
+    [
+      "smooth",
+      "maximization",
+      7
+    ],
+    [
+      "smooth",
+      "maximization",
+      8
+    ],
+    [
+      "rough",
+      "maximization",
+      13
+    ],
+    [
+      "rough",
+      "maximization",
+      14
+    ],
+    [
+      "smooth",
+      "maximization",
+      15
+    ],
+    [
+      "smooth",
+      "maximization",
+      16
+    ],
+    [
+      "rough",
+      "maximization",
+      21
+    ],
+    [
+      "rough",
+      "maximization",
+      22
+    ],
+    [
+      "smooth",
+      "maximization",
+      23
+    ],
+    [
+      "smooth",
+      "maximization",
+      24
+    ],
+    [
+      "rough",
+      "maximization",
+      29
+    ],
+    [
+      "rough",
+      "maximization",
+      30
+    ],
+    [
+      "smooth",
+      "maximization",
+      31
+    ],
+    [
+      "smooth",
+      "maximization",
+      32
+    ],
+    [
+      "rough",
+      "maximization",
+      36
+    ],
+    [
+      "rough",
+      "maximization",
+      37
+    ],
+    [
+      "smooth",
+      "maximization",
+      38
+    ],
+    [
+      "smooth",
+      "maximization",
+      39
+    ]
+  ],
+  "prompt": {
+    "version": "standard",
+    "sha256": "3709d7c95403a747aa7704177dd7bd5d144bf4d14505852a460c093c2fd494d3",
+    "reply": "answer-only",
+    "think_words": 100
+  },
+  "max_attempts": 3,
+  "budget_cap": 0.01,
+  "pilot": {
+    "run_id": "20261206-091529_wu2018_maxgoal-sonnet_pilot",
+    "unit": "rough_maximization_p005",
+    "counts_as_data": true
+  },
+  "settings_hash": "ee9c00d29dee648a1e3bae3ee06bfcb2c19885be02099c49fc2336442d6483e1",
+  "plan_hash": "38e232f431f0a3e85292110da633086b9f6cf0ffb83214e28d64d9cf8a5e5d7c",
+  "git_commit": "b6870b3a",
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.4.2",
+    "pandas": "3.0.2",
+    "httpx": "0.28.1"
+  }
+}
