@@ -223,11 +223,14 @@ def draw_path(ax, field, tiles, colour):
     return image
 
 
-def example_maps(trials, maps, players=("people", "sonnet", "terra")):
-    """The paths of the people, Sonnet and Terra on the two example rounds, over the landscape."""
-    fig = plt.figure(figsize=(8, 6.45))
-    blocks = fig.add_gridspec(len(EXAMPLES), len(players), left=.09, right=.98, top=.99, bottom=.19,
-                              wspace=.09, hspace=.17)
+def example_maps(trials, maps, players=("people", "sonnet", "terra"), png=None):
+    """The paths of the people, Sonnet and Terra on the two example rounds, over the landscape.
+    With `png`, the same figure is written to that path with a title on every panel (the player
+    and the number of tiles it clicked), for the README; the paper's copy gets its panel titles
+    from LaTeX."""
+    fig = plt.figure(figsize=(8, 6.45 if png is None else 6.75))
+    blocks = fig.add_gridspec(len(EXAMPLES), len(players), left=.09, right=.98, bottom=.19,
+                              wspace=.09, **(dict(top=.99, hspace=.17) if png is None else dict(top=.955, hspace=.2)))
     for row, (level, person, rnd) in enumerate(EXAMPLES):
         sample = trials[(trials["goal"] == level) & (trials.participant == person) & (trials["round"] == rnd)]
         first = sample.iloc[0]
@@ -244,6 +247,9 @@ def example_maps(trials, maps, players=("people", "sonnet", "terra")):
             ax.scatter(gx, gy, marker="*", s=94, facecolor=style.WHITE, edgecolor=style.INK, linewidth=.8, zorder=6)
             if col == 0:
                 ax.set_ylabel(GOAL_LABELS[row], labelpad=6)
+            if png is not None:
+                ax.set_title(f"{'Human' if p == 'people' else NAMES[p]}: {frame.tile.iloc[1:].nunique()} tiles in {len(frame) - 1} clicks",
+                             fontsize=9.5, pad=5)
     colorax = fig.add_axes([.32, .12, .36, .018])
     scale = fig.colorbar(im, cax=colorax, orientation="horizontal", ticks=[0, .25, .5, .75, 1])
     scale.set_label("Underlying tile value", labelpad=1, fontsize=9)
@@ -251,7 +257,12 @@ def example_maps(trials, maps, players=("people", "sonnet", "terra")):
              ("o", "none", style.INK, "Focal local peak"), ("*", style.WHITE, style.INK, "Global maximum")]
     legend(fig, [Line2D([], [], ls="", marker=m, markerfacecolor=f, markeredgecolor=e, ms=8, label=l)
                  for m, f, e, l in marks], y=.002)
-    save(fig, "example-paths")
+    if png is None:
+        save(fig, "example-paths")
+    else:
+        png.parent.mkdir(parents=True, exist_ok=True)
+        fig.savefig(png, dpi=200, facecolor=style.WHITE, metadata={"Software": None})
+        plt.close(fig)
 
 
 def example_tiles(forecasts):

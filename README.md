@@ -1,9 +1,115 @@
-# Settle or Search? How Language Models Choose the Next Option on a Human Generalization Task
+<h1 align="center">Settle or Search?</h1>
 
-Marcos Hirai Catao, Knut Opland Moen and Henry Xu
+<p align="center">
+  <b>How language models choose the next option on a human generalization task</b><br>
+  Four LLMs take the participant's seat in the spatially correlated bandit of
+  <a href="https://doi.org/10.1038/s41562-018-0467-4">Wu et al. (2018)</a>, and are compared with the
+  people who played the same rounds.
+</p>
 
-This repository holds the paper, every model call behind it, and the code that turns those
-calls into the paper's tables and figures.
+<p align="center">
+  Marcos Hirai Catao · Knut Opland Moen · Henry Xu
+</p>
+
+<p align="center">
+  <a href="paper/main.pdf">Paper (PDF)</a> ·
+  <a href="runs/MANIFEST.md">Data: model calls</a> ·
+  <a href="data/wu2018">Data: humans</a> ·
+  <a href="#reproduce-the-paper-from-the-published-data">Reproduce</a> ·
+  <a href="experiment/README.md">Rerun guide</a>
+</p>
+
+<p align="center">
+  <img alt="python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-555">
+  <img alt="code MIT" src="https://img.shields.io/badge/code-MIT-6a9f2a">
+  <img alt="data CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-8a8a8a">
+</p>
+
+<p align="center">
+  <img src="docs/example-paths.png" width="720"
+       alt="Paths of a human, Sonnet 5.5 and GPT-6.1 Terra on the same two 40-click rounds">
+</p>
+
+<p align="center"><sub>
+  Two rounds of 40 clicks, each played on the same grid by a person, Sonnet 5.5 and GPT-6.1 Terra.
+  When every click earns a reward (top), the two models <i>settle</i> on a few tiles around a local
+  peak. When only the best tile counts (bottom), they <i>search</i> more widely. Circle size: clicks
+  on that tile. Figure 3 of the paper.
+</sub></p>
+
+LLMs are increasingly asked to choose the next experiment, configuration or candidate, and with
+few tries that means generalizing from tried options to similar untried ones. People do this
+well, and Wu et al. measured how on a grid of tiles with hidden rewards in which neighbouring
+tiles have similar rewards. We put **Claude Sonnet 5.5, Claude Haiku 5.5, GPT-6 Luna and
+GPT-6.1 Terra**, each at its lowest reasoning setting, in the participant's seat. We log every
+prompt and reply, and compare the models with the people and with reference agents. We are not
+only asking whether the LLMs are *good* at the task. We are asking *how* they search.
+
+## Contents
+
+- [The task](#the-task)
+- [What we found](#what-we-found)
+- [At a glance](#at-a-glance)
+- [What is in this repository](#what-is-in-this-repository)
+- [Reproduce the paper from the published data](#reproduce-the-paper-from-the-published-data)
+- [The data](#the-data)
+- [Run the experiments again](#run-the-experiments-again)
+- [Tests](#tests)
+- [Things to know when reading the results](#things-to-know-when-reading-the-results)
+- [Repository layout](#repository-layout)
+- [Licence and citation](#licence-and-citation)
+
+## The task
+
+A round is an 11 × 11 grid of 121 tiles with hidden rewards and a budget of 20 or 40 clicks, so
+there are far more tiles than clicks. Nearby tiles have similar rewards, strongly on *smooth*
+grids and weakly on *rough* ones. One tile is revealed for free at the start. Every click shows
+a noisy reward for that tile, and a tile can be clicked again.
+
+The models play the same grids, starting tiles and click budgets as the human participants,
+under two goals: *reward collection*, where every click counts, and *maximization*, where only
+the best tile found counts. Each decision is one fresh model call. Beyond the matched rounds we
+remove the spatial structure (shuffled grids), draw the board instead of listing it, add the
+model's earlier rounds to the prompt, and ask the models for choices and reward forecasts on
+boards taken from human play with one or 21 clicks left.
+
+## What we found
+
+- **The models use the spatial structure.** All four earn less on shuffled grids, where
+  neighbouring tiles are no longer similar.
+- **The models do not share one way of searching.** Under reward collection the two larger
+  models, Sonnet and Terra, settle early on a good tile. They earn more than the humans (0.77
+  and 0.78 against 0.65 points per click) and find a worse best tile (0.86 against 0.93).
+- **The two smaller models search more like the humans.** Haiku and Luna keep opening new
+  tiles and, like the humans, still do so on the last click.
+- **Search follows the goal and the budget.** All four explore more when more clicks remain,
+  and Sonnet and Terra re-click far less under maximization.
+- **A Gaussian-process agent does as well as the best model or better** under both goals.
+
+So a model's score says little about how it searches, and how it searches depends on both the
+model and the goal.
+
+## At a glance
+
+Matched rounds, 160 per row (eight rounds for each of 20 people). The full table, with
+intervals and the other reference agents, is Table 1 of the paper
+([`results/baselines/summary.csv`](results/baselines/summary.csv)).
+
+| Player | Points/click (reward collection) | Re-clicks (reward collection) | Best tile (maximization) | Re-clicks (maximization) |
+|---|---:|---:|---:|---:|
+| Humans | 0.652 | 16.7% | 0.920 | 11.2% |
+| Haiku 5.5 | 0.612 | 6.4% | 0.920 | 2.8% |
+| GPT-6 Luna | 0.616 | 15.5% | 0.895 | 18.0% |
+| Sonnet 5.5 | 0.771 | 59.3% | 0.912 | 17.8% |
+| GPT-6.1 Terra | 0.779 | 62.1% | 0.942 | 9.3% |
+| Random | 0.484 | 11.8% | 0.900 | 11.9% |
+| GP-UCB, oracle | 0.827 | 60.5% | 0.973 | 50.5% |
+
+Points/click is the average noisy reward divided by 100. Best tile is the largest underlying
+value clicked (grid maximum 1). A re-click returns to a tile that is already revealed. The
+GP-UCB agent's exploration weight is the best of twelve on these same rounds, which favours it.
+
+## What is in this repository
 
 - **Paper:** [`paper/main.pdf`](paper/main.pdf), source in [`paper/main.tex`](paper/main.tex).
 - **Data:** [`runs/`](runs) holds all 132,490 logged model calls in 76 run folders, listed in
@@ -14,15 +120,6 @@ calls into the paper's tables and figures.
 - **Experiments:** [`experiment/`](experiment) and [`pipeline/`](pipeline) hold the plan and the
   runner that collected the data. [`experiment/README.md`](experiment/README.md) explains how to
   collect it again.
-
-## What the study does
-
-Four language models (Claude Haiku 5.5, Claude Sonnet 5.5, GPT-6 Luna and GPT-6.1 Terra) play
-the spatially correlated bandit task of Wu et al. (2018) on the same grids, starting tiles and
-click budgets as human participants. Each decision is one fresh model call. The paper compares
-the models with the humans and with reference agents (random clicking, a simulated human model,
-and Gaussian-process agents), and then asks the models for choices and reward forecasts on
-boards taken from human play.
 
 ## Reproduce the paper from the published data
 
@@ -57,6 +154,9 @@ long.
 `--check` compares what was just written with the committed copies and lists any difference.
 Tables and CSV files should match exactly. Figure PDFs are not compared, because their bytes
 depend on the matplotlib version.
+
+The figure at the top of this page is `docs/example-paths.png`, the paper's `example-paths.pdf`
+with panel titles. `python -m analysis.readme_figure` redraws it.
 
 ### The slow steps
 
@@ -164,6 +264,7 @@ python -m pytest -q      # about 710 tests, no network and no model calls
 | `data/wu2018/` | Human data, environments and published model fits of Wu et al. (2018) |
 | `analysis/` | From run folders to exhibits; `reproduce.py` runs every step in order |
 | `results/` | Tables written by the analysis |
+| `docs/` | The figure shown at the top of this page |
 | `pipeline/` | The task, prompts, agents, runner and verification |
 | `experiment/` | The plan of the 36 arms, the four model configurations, and the rerun guide |
 | `tests/` | Tests of the pipeline and the analysis |
