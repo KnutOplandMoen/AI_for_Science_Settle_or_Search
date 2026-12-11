@@ -278,3 +278,15 @@ python -m pytest -q      # about 710 tests, no network and no model calls
   ([`data/wu2018/LICENSE`](data/wu2018/LICENSE)). If you use it, cite
   Wu, C. M., Schulz, E., Speekenbrink, M., Nelson, J. D., and Meder, B. (2018). Generalization
   guides human exploration in vast decision spaces. *Nature Human Behaviour*, 2, 915–924.
+
+To cite this work:
+
+```bibtex
+@misc{hiraicatao2026settle,
+  title        = {Settle or Search? How Language Models Choose the Next Option on a Human
+                  Generalization Task},
+  author       = {Hirai Catao, Marcos and Opland Moen, Knut and Xu, Henry},
+  year         = {2026},
+  howpublished = {\url{https://github.com/KnutOplandMoen/AI_for_Science_Settle_or_Search}}
+}
+```
