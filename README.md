@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="paper/main.pdf">Paper (PDF)</a> ·
+  <a href="docs/settle-or-search.pdf">Paper (PDF)</a> ·
   <a href="runs/MANIFEST.md">Data: model calls</a> ·
   <a href="data/wu2018">Data: humans</a> ·
   <a href="#reproduce-the-paper-from-the-published-data">Reproduce</a> ·
@@ -111,7 +111,8 @@ GP-UCB agent's exploration weight is the best of twelve on these same rounds, wh
 
 ## What is in this repository
 
-- **Paper:** [`paper/main.pdf`](paper/main.pdf), source in [`paper/main.tex`](paper/main.tex).
+- **Paper:** [`docs/settle-or-search.pdf`](docs/settle-or-search.pdf). The LaTeX source is in `paper/`,
+  a git submodule that points to the authors' Overleaf project.
 - **Data:** [`runs/`](runs) holds all 132,490 logged model calls in 76 run folders, listed in
   [`runs/MANIFEST.md`](runs/MANIFEST.md). [`data/wu2018/`](data/wu2018) holds the human data of
   Wu et al. (2018).
@@ -264,7 +265,7 @@ python -m pytest -q      # about 710 tests, no network and no model calls
 | `data/wu2018/` | Human data, environments and published model fits of Wu et al. (2018) |
 | `analysis/` | From run folders to exhibits; `reproduce.py` runs every step in order |
 | `results/` | Tables written by the analysis |
-| `docs/` | The figure shown at the top of this page |
+| `docs/` | The paper as a PDF and the figure shown at the top of this page |
 | `pipeline/` | The task, prompts, agents, runner and verification |
 | `experiment/` | The plan of the 36 arms, the four model configurations, and the rerun guide |
 | `tests/` | Tests of the pipeline and the analysis |
