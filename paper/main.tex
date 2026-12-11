@@ -74,9 +74,7 @@ Understanding how an agent searches the space of possible experiments is difficu
 for several reasons. In any given field, that space can be large and
 high-dimensional. There may be several ways to represent the same experiment,
 and the outcomes of different experiments can be related in complicated ways.
-We focus on this last feature. When given similar experimental conditions that will tend to
-produce similar outcomes, a scientist can then use measurements done with one set of
-conditions to make inferences about what they would observe under another.
+In this project, we focus on the last feature. A researcher may use measurements from one experiment to make inferences about what they would observe under another experiment, and these inferences can be used to decide which experiments to conduct.
 
 We model the choice of the next experiment using the spatially correlated bandit
 problem of \citet{wu2018generalization}. Each tile on an \(11 \times 11\) grid represents
@@ -93,34 +91,32 @@ An attractive feature of this setting is that we can compare the behavior of
 LLMs with that of humans: Wu and colleagues recorded the tiles each participant
 chose and the rewards they observed. We can therefore give an LLM the same grid,
 starting tile, and click budget as a human participant and compare their
-decisions over the course of a round---we go beyond comparing their performance
-and investigate how their search decisions differ. In addition to this we compare them with reference search agents that show how other statistical methods do on the same grids as humans and LLMs. We also give LLMs modified
-versions of the original task in order to better understand what drives their
-decisions. Given the same history of observations, we ask the models, in
-separate calls, what rewards they expect at particular tiles and which tile they
-would choose next. We also vary the number of clicks remaining, which allows us
-to investigate how the models trade off earning an immediate reward against
-learning about the landscape while there is still time to use that information.
+decisions over the course of a round. We also compare the performance of humans and LLMs with that of reference agents that use statistical methods to explore the grid.
+
+Beyond comparing performance, our approach allows us to investigate what drives the differences in LLMs' performance and behavior. In particular, we use modified versions of the task to elicit the LLMs' beliefs. Given the same history of observations, we ask the models what rewards they expect at particular tiles and which tile they
+would choose next. We also vary the number of clicks remaining, which lets us quantify how the models trade off earning an immediate reward against
+exploring the grid to obtain information about the distribution of rewards.
 
 There is an important sense in which the grid simplifies the scientist's
 decision problem. A scientist draws on experience and theory when choosing an
-experiment \citep{klahr1988dual}. This may suggest where one can begin to or provide a reason to pursue a hypothesis that initially seems not promising. The LLM is told that nearby tiles tend to have similar rewards on the grid, but not to what extent, and the coordinates have no scientific meaning of their own. While we acknowledge that this makes the task far less realistic, it lets us study in isolation how the model uses the evidence it gathers during search, without us having to separate evidence from what it already knows about the problem.
+experiment \citep{klahr1988dual}. This may suggest where one can begin to or provide a reason to pursue a hypothesis that initially seems not promising. The LLM is told that nearby tiles tend to have similar rewards on the grid but the coordinates have no scientific meaning of their own. While we acknowledge that this makes the task far less realistic, it allows us to study in isolation how the model uses the evidence it gathers during search, without having to separate evidence from what it already knows about the problem.
 
-We find that the comparison with humans depends on the objective. If every click earns a reward, Sonnet and Terra earn more than the humans who played the same grids. To accomplish this they return to tiles about as often as a well performing search agent, but the best tile they find is worse than the humans. When the goal is to find the best tile, no model clearly differs from humans, and a search agent finds the single best tile far more often than either. All four of the models open new tiles more often when more clicks remain, but on the last click, when nothing can be done with the information gain from that tile, Luna and Haiku still open a new one more than half the time, just like humans did in their rounds. All four
-models expect rewards to be more uncertain farther from the tiles they have
-seen. Even after we take these forecasts into account, the models differ in
-how willing they are to give up an immediate reward to try a new tile. Our contributions are (i) a comparison of prompted LLMs with humans on identical rounds of this task, with reference agents, (ii) a test of whether or not models explore less when fewer clicks remain and (iii) reward forecasts with uncertainty ranges, asked for boards and scored against statistical benchmarks. 
+We have three main findings. First, the performance of LLMs relative to humans depends on the objective. When the objective is to maximize the sum of rewards within a round, larger models like Sonnet and Terra earn more than the humans who played the same grids. To accomplish this they return to previously explored tiles more frequently, but the best tile they find is worse than the humans. When the goal is to find the best tile, no model clearly outperforms humans, and a search agent that uses statistical methods finds the single best tile far more often than either.
+
+Second, we find evidence that smaller models (Luna and Haiku) make choices that are obviously sub-optimal. All four LLMs open new tiles more often when more clicks remain in the round, which is to be expected as information about the reward distribution is more valuable when more clicks remain. However, in the last click, nothing can be done with the information gained from opening a new tile. Nonetheless, Luna and Haiku still open a new tile on the last click more than half the time. We find that this is not explained by incorrect belief formation as both models appear to form the correct beliefs. Instead, we find that this can be explained by the LLMs incorrectly valuing information acquisition in the last round.
+
+Third, the elicited beliefs also show the LLMs understand that the rewards are spatially correlated. They are more uncertain about the rewards of tiles that are further away from previously clicked tiles but underestimate the strength of the spatial correlation.
+
+The paper proceeds as follows. Section \ref{sec:background} describes the existing related work. Section \ref{sec:methods} explains the methodology, and Section \ref{sec:results} describes the results. Section \ref{sec:discussion} discusses the findings and their limitations. Section \ref{sec:conclusion} concludes and suggests directions for future work.
+
+
 
 \section{Background and related work}\label{sec:background}
-
-\paragraph{Gaussian process search.}
-
-One way to search the grid is to for instance for each tile, keep a prediction of its reward and measure how uncertain this prediction is. A Gaussian-process (GP) regression does this. The tiles that are near observed ones get low uncertainty, where a length scale sets how far an observation reaches. We generate our smooth grids with a length scale of two tiles, and the rough ones with one, as in \citet{wu2018generalization}. An Upper Confidence Bound (UCB) rule will click the tile with the highest predicted reward plus a multiple of $\beta$ of its uncertainty \citep{srinivas2010gaussian}. Using $\beta = 0$ the agent will always take the best prediction, while a larger $\beta$ makes it try uncertain tiles. This combination is called GP-UCB, where \citet{wu2018generalization} found that GP-UCB with a preference for tiles near the last click best predicted the choices of most participants, better than a model that learns about each tile separately. 
 
 \paragraph{Related work.}
 Recent work on LLMs in science asks whether they can propose ideas that
 scientists judge novel \citep{si2025novel}. Our question arises once there
-are already more experiments to run than the budget allows, which in a large degree connects to
+are already more experiments to run than the budget allows, which connects to
 work on how humans and LLMs decide when to explore.
 \citet{wilson2014humans} found that humans were more willing to try a less
 familiar option when they had more choices left. \citet{binz2023using} found
@@ -166,8 +162,8 @@ so on a smooth grid it extends farther than on a rough one.
 Figure~\ref{fig:tiles} shows an example of each, with what an agent could know after
 19 clicks in the left panels and the underlying rewards in the right panels.
 Figure~\ref{fig:boards} shows one grid of each kind with the path of the human who played it. We use
-both objectives of the original study. Under reward accumulation every click earns
-points, whereas under maximization the score depends only on the highest payoff the
+both objectives of the original study. Under reward \textit{accumulation} every click earns
+points, whereas under \textit{maximization} the score depends only on the highest payoff the
 agent reveals.
 
 \begin{figure}[htbp]
@@ -182,15 +178,14 @@ number of active clicks on a tile. Panel A is rough grid 7 (participant 18, roun
 smooth grid 13 (participant 27, round 5), both 20-click reward-collection rounds.}
 \end{figure}
 
-
 For each objective we take the eight rounds played by each of
 \BOnePairs{} human participants, ten on smooth grids and ten on rough grids.
 Claude Haiku~5.5, Claude Sonnet~5.5, GPT-6 Luna and GPT-6.1 Terra are each
 given the same grid, starting tile and click budget as the matched human, and
 choose for themselves from there. The payoff noise is not the noise the human
 saw. We draw it anew, but use the same draw for every LLM and reference agent
-on that round. How much the resulting paths can differ is illustrated in
-Figure~\ref{fig:paths}. Every decision is a fresh call, in which the prompt
+on that round. Figure~\ref{fig:paths} illustrates a few different decision paths.
+Every decision is a fresh call, in which the prompt
 lists the coordinates and payoffs observed so far in the round, states how many
 clicks are left and asks which tile to click next. All models are run at their
 lowest available reasoning setting. Under accumulation we compare each model
@@ -203,8 +198,13 @@ early, so we also replay the matched rounds with five agents that make no model 
 The first is a random agent, which clicks any tile with equal probability. The second
 always goes back to the tile with the highest payoff so far, and because only the starting
 tile is revealed at the beginning it never leaves that tile. The third simulates the model
-that \citet{wu2018generalization} fitted to the choices of each matched participant. The
-remaining two are GP-UCB agents (Section~\ref{sec:background}). The \emph{learned} agent
+that \citet{wu2018generalization} fitted to the choices of each matched participant.
+The remaining two are GP-UCB agents (Section~\ref{sec:background}).
+
+The GP-UCB agents use a Gaussian process (GP) regression to model the agent's beliefs about
+the reward distribution on the grid. This has the desirable feature that tiles near observed ones get low uncertainty, where a length scale parameter determines how far an observation reaches. The choice of which tile to click follows as an Upper Confidence Bound (UCB) rule. The agent clicks the tile with the highest predicted reward plus a multiple of $\beta$ of its uncertainty \citep{srinivas2010gaussian}. Using $\beta = 0$ the agent will always take the best prediction, while a larger $\beta$ makes it try uncertain tiles. This combination is called GP-UCB, where \citet{wu2018generalization} found that GP-UCB with a preference for tiles near the last click best predicted the choices of most participants, better than a model that learns about each tile separately. 
+
+The \emph{learned} agent
 re-estimates the length-scale and the spread of rewards before every click, using only the
 payoffs seen in the round, while the \emph{oracle} is handed the true length-scale together
 with the mean and variance of rewards for that kind of grid, none of which a player is told.
@@ -213,15 +213,6 @@ Table~\ref{tab:overall} reports the best one for each goal. Note that this choic
 on the very outcome being compared and therefore favors the agents, which is why we also
 report the learned agent at a single $\beta$.
 
-\paragraph{Robustness of the comparison.}
-We ran three further experiments, all under reward accumulation, to see what the comparison
-depends on. In the first, the models play newly generated grids of the same kind, which
-tells us whether their scores rely on the original boards being public. In the second, they
-play those new grids again but with the rewards shuffled over the tiles, so that the prompt
-is unchanged while neighbors no longer carry any information. In the third, they replay the
-matched rounds with the board additionally drawn as a grid in the prompt. This is closer to
-what the human participants saw, and it also gives us some measure of how sensitive the
-results are to a change in the prompt.
 
 \paragraph{Experience across rounds.}\label{app:history}
 A human participant plays eight grids one after another, whereas in the main experiment
@@ -238,27 +229,25 @@ requires having seen the same kind of landscape before.
 To look at a single choice in isolation, we hand the LLM the history of a human round up to
 a fixed point in play. We use 150 reward-accumulation boards from
 \BFivePeopleN{} participants, half of them smooth and half rough. On each board the
-model sees the free starting tile and the payoffs from the first 19 human
+model sees the starting tile and the payoffs from the first 19 human
 clicks, including any returns to an earlier tile. It is then told either that the
 round has 20 clicks in total or that it has 40, and is asked which tile
 it would click next. The observed payoffs are therefore identical in the two cases,
 and the only difference is whether the agent has one last opportunity to collect
-reward or can still use this measurement to guide 20 later clicks. We ask four
-times independently at each deadline, and each replay ends at that choice. Our
-preregistered comparison is how often the models open a new tile at the two
-deadlines. The comparisons of immediate rewards and the choice models described
-below are exploratory.
+reward or can still use this measurement to guide subsequent clicks. We ask four
+times independently at each deadline, and each replay ends at that choice. We then compare how often the models open a new tile at the two
+deadlines. We later use the choices from this set of experiments along with the elicited beliefs to quantify how models trade off rewards and information acquisition.
 
 \paragraph{Eliciting beliefs.}
 On the same boards and at the same two deadlines, we also ask the model what it
-expects a fresh click to yield at selected tiles. For each tile we request
+expects a fresh click to yield at a random sample of tiles. For each tile we request
 a point forecast and a range that the model believes will contain the payoff
 with 80\% probability. The selected tiles include revealed tiles, hidden tiles that
 share an edge with a revealed tile, and hidden tiles farther away. We ask twice at
 each deadline and in calls that are separate from the choice calls, so a model that is
 making a choice never sees the forecasts it gave us. Whenever we have a
-forecast for the tile chosen on the last click, we can in addition compare its
-expected payoff with that of the probed tile the model rated highest. Because
+forecast for the tile chosen on the last click, we can compare its
+expected payoff with that of the tile that the model expected to yield the highest reward. Because
 we know the underlying landscape and how noise enters the displayed payoff,
 each point forecast can be compared with the tile's expected payoff, and we can
 calculate the probability that a fresh measurement falls inside the stated
@@ -326,7 +315,7 @@ actually chose separately, using the recorded landscape
 95\% intervals by resampling human participants with all their boards and
 both deadlines, holding the estimated belief maps fixed.
 
-\section{Results}
+\section{Results}\label{sec:results}
 
 \paragraph{Reward accumulation.}
 Sonnet and Terra earn more per click than the humans who played the same grids
@@ -378,19 +367,6 @@ We call a difference a \emph{change} if its 95\% interval excludes zero and the 
 least 0.05 points per click, \emph{no change} if the whole interval lies within $\pm0.05$, and
 \emph{unresolved} otherwise.
 
-\paragraph{Robustness.}
-\emph{Public boards.} On newly generated grids, reward per click differs from the published
-grids by at most 0.023 for any model. We see no sign that scores rest on recalled boards, though differences up to about
-0.05 cannot be excluded. \emph{Spatial structure.} With rewards shuffled over the tiles, Haiku
-loses 0.120 points per click and Luna 0.071 (both a change), and Sonnet and Terra 0.035
-(Figure~\ref{fig:robustness}). Random clicking is unaffected and the oracle, which
-assumes structure, loses 0.204. Because the prompt still says that good tiles lie together,
-these losses show that the models' choices follow position, whether from the instruction or
-from what they observe. Sonnet and Terra lose least and still earn 0.73 and 0.74: most of
-their reward comes from staying on a good tile, which does not require neighbors to be
-informative. Humans did not play shuffled grids, so this does not say how much of the gap to
-humans is due to structure. \emph{Presentation.} Adding a drawn board to the prompt changes
-reward by at most 0.016, so gives no change for all four (Figure~\ref{fig:robustness}).
 
 \paragraph{In-context learning.}
 Does giving the LLM a record of its earlier rounds change how it plays?
@@ -487,24 +463,62 @@ in common, then, is a greater willingness to open a new tile while there is
 still time to use what it reveals. The width of the forecast interval alone
 does not explain this shift.
 
-\section{Discussion}
+\section{Discussion}\label{sec:discussion}
 
 In a scientific setting, whether continued search is desirable depends on
 what the scientist is trying to accomplish. A geologist trying to locate
-the richest deposit may reasonably pass up a
-site known to have a high concentration of a mineral. If the aim is to
-recover as much of the mineral as possible over the next few samples, it
-may make sense to return to that same site. We see this distinction in
-the larger models' choices.
-Returning to good tiles gives them an advantage over humans when every
-click counts toward their reward. This brings them close to a Gaussian-process agent that knows how the
-landscapes were made. The advantage largely disappears when the objective is
-to find the best tile. There, humans and all four LLMs find tiles only
-slightly better than random clicking, while the same kind of agent reaches the
-global maximum in most rounds. The smaller models differ in another way. Even on the last click, when another measurement has
-no value for a later decision, they often pass up a known, high-paying tile, as the humans did
-in their own rounds. For Haiku, some of these choices earn less than it could have earned
-by following its own stated forecasts.
+the richest deposit may reasonably pass up a site known to have a high
+concentration of a mineral. If the aim is to recover as much of the mineral
+as possible over the next few samples, it may make sense to return to that
+same site. We see this distinction in the larger models' choices. Returning
+to good tiles gives them an advantage over humans when every click counts
+toward their reward. This brings them close to a Gaussian-process agent
+that knows how the landscapes were made. The advantage largely disappears
+when the objective is to find the best tile. There, humans and all four
+LLMs find tiles only slightly better than random clicking, while the same
+kind of agent reaches the global maximum in most rounds.
+
+If Sonnet and Terra earn much of their reward by returning to a good tile,
+they should still do well when neighboring tiles cease to be informative.
+This is what we find when we have the models play the same newly generated
+grids with rewards either in their original locations or shuffled over the
+tiles, with every click counting toward the score (Figure~\ref{fig:robustness}, panel A).
+Sonnet and Terra each lose 0.035 points per click and still earn 0.73 and
+0.74, respectively. Haiku loses 0.120 points per click and Luna loses 0.071.
+Random clicking is unaffected, while the oracle, which assumes spatial
+structure, loses 0.204. The prompt still tells the models that nearby tiles
+tend to have similar rewards, so the losses could reflect either what the
+models were told or what they learned from the payoffs they observed.
+Humans did not play shuffled grids, so we cannot tell how much of the
+gap between models and humans is due to spatial structure.
+
+Two other features of the comparison appear to matter little for reward
+accumulation. The grids the humans played are public, but each model's
+reward per click on newly generated grids of the same kind is within
+0.023 points of its reward on the published grids. We see no sign that scores depend on recalling
+the published boards, though differences of up to about 0.05 cannot be
+excluded. The humans also saw a grid, whereas the models received a list of
+coordinates and payoffs. Adding a drawing of the board to the prompt on the
+matched rounds changes reward by at most 0.016 points per click for any of
+the four models (Figure~\ref{fig:robustness}, panel B).
+
+The smaller models differ in another way. Even on the last click, when
+another measurement has no value for a later decision, they often pass up
+a known, high-paying tile, as the humans did in their own rounds. For
+Haiku, some of these choices earn less than it could have earned by
+following its own stated forecasts.
+
+There is a limit, however, to what we learn from asking an LLM for a
+forecast. We observe what the model reports
+in a separate call, and we estimate its forecasts at tiles we did not ask
+about. Errors in those estimates can look like a preference for new tiles.
+Moreover, a wide interval may reflect noise that another measurement would
+do little to resolve. The choice estimates describe how much expected
+reward the model appears willing to give up at the current decision. To
+value the information itself, we would also need to know how the model
+would revise its beliefs after a measurement and what experiment it would
+choose next. The human data provide a comparison for search behavior, but
+we do not observe human forecasts on these same boards.
 
 Our setting is highly stylized. In choosing which experiment to run, a
 scientist can use both the evidence at hand and a theory of how the world
@@ -517,17 +531,13 @@ to a scientist. We also give the agent the possible experiments in
 advance. It never has to formulate a hypothesis, decide how to represent
 it or design a measurement that would distinguish it from an alternative.
 
-A further limitation concerns what we learn from asking an LLM for a
-forecast. We observe what the model reports in a separate call, and we
-estimate its forecasts at tiles we did not ask about. Errors in those
-estimates can look like a preference for new tiles. Moreover, a wide
-interval may reflect noise that another measurement would do little to
-resolve. The choice estimates describe how much expected reward the model
-appears willing to give up at the current decision. To value the
-information itself, we would also need to know how the model would revise
-its beliefs after a measurement and what experiment it would choose next.
-The human data provide a comparison for search behavior, but we do not
-observe human forecasts on these same boards.
+\section{Conclusion}\label{sec:conclusion}
+
+Sonnet and Terra earn more per click than humans by returning to good
+tiles, even though humans find better tiles on the same grids. For Haiku,
+comparing choices with forecasts reveals a different cost. On some boards
+it could have earned more on its last click by choosing the tile it rated
+highest among those we asked about.
 
 A natural next step is to use this framework in a setting where the
 experimental conditions have scientific meaning. We could, for instance,
@@ -615,17 +625,6 @@ Sonnet opened one new tile and Terra six in their 600 terminal choices, making t
 
 \clearpage
 \section*{Figures}
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=.9\linewidth]{generated/main-results/robustness_bars.pdf}
-\caption{Points per click without spatial structure (A) and with a drawn board (B)}\label{fig:robustness}
-\exhibitnote{Reward accumulation, lowest reasoning setting, 20 participants (160 rounds) per bar.
-Panel A: newly generated grids (filled) and the same grids with their rewards shuffled over the
-tiles (hatched). Panel B: the matched rounds of Table~\ref{tab:overall} with the coordinate list
-only (filled) or with the board also drawn in the prompt (hatched); the dashed line is the matched
-humans. Error bars are 95\% intervals of each bar's own mean over participants. Numbers above the
-bars are the paired differences (hatched minus filled).}
-\end{figure}
 
 \begin{figure}[htbp]
 \centering
@@ -689,6 +688,18 @@ matched to 20 people. Fractions count rounds reaching the exact maximum. Panel E
 \caption{Grid coverage with and without earlier rounds in reward collection}\label{fig:history-coverage}
 \exhibitnote{Coverage counts distinct actively clicked tiles out of 121. Both conditions show the same human choices. Curves average 69 short and 71 long rounds per condition, except for Sonnet
 (42 of each).}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.9\linewidth]{generated/main-results/robustness_bars.pdf}
+\caption{Points per click without spatial structure (A) and with a drawn board (B)}\label{fig:robustness}
+\exhibitnote{Reward accumulation, lowest reasoning setting, 20 participants (160 rounds) per bar.
+Panel A: newly generated grids (filled) and the same grids with their rewards shuffled over the
+tiles (hatched). Panel B: the matched rounds of Table~\ref{tab:overall} with the coordinate list
+only (filled) or with the board also drawn in the prompt (hatched); the dashed line is the matched
+humans. Error bars are 95\% intervals of each bar's own mean over participants. Numbers above the
+bars are the paired differences (hatched minus filled).}
 \end{figure}
 
 \clearpage
